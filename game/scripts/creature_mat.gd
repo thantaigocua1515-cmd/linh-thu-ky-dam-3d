@@ -1,9 +1,12 @@
 class_name CreatureMat
-## Shared material builder for Blender-exported creatures/characters.
+## Shared material builder for creatures/characters (toon shader + optional inverted-hull outline).
 
 static var _shader: Shader
+static var _toon: Shader
+static var _outline: Shader
 static var _nh: NoiseTexture2D
 static var _nn: NoiseTexture2D
+static var outline := true
 
 
 static func detail() -> Array:
@@ -22,6 +25,7 @@ static func detail() -> Array:
 	return [_nh, _nn]
 
 
+## Legacy PBR material for Blender-exported glb models.
 static func make(params: Dictionary = {}) -> ShaderMaterial:
 	if _shader == null:
 		_shader = load("res://shaders/creature.gdshader")
@@ -33,6 +37,33 @@ static func make(params: Dictionary = {}) -> ShaderMaterial:
 	for k in params:
 		m.set_shader_parameter(k, params[k])
 	return m
+
+
+static func make_toon(params: Dictionary = {}, line := 0.012) -> ShaderMaterial:
+	if _toon == null:
+		_toon = load("res://shaders/toon.gdshader")
+		_outline = load("res://shaders/outline.gdshader")
+	var d := detail()
+	var m := ShaderMaterial.new()
+	m.shader = _toon
+	m.set_shader_parameter("detail_h", d[0])
+	for k in params:
+		if k != "emit_energy" or true: m.set_shader_parameter(k, params[k])
+	if outline and line > 0.0:
+		var o := ShaderMaterial.new()
+		o.shader = _outline
+		o.set_shader_parameter("detail_h", d[0])
+		o.set_shader_parameter("width", line)
+		if params.has("hue_shift"): o.set_shader_parameter("hue_shift", params.hue_shift)
+		m.next_pass = o
+	return m
+
+
+static func setp(m: ShaderMaterial, k: String, v) -> void:
+	if m == null: return
+	m.set_shader_parameter(k, v)
+	if m.next_pass and k in ["dissolve", "fade", "hue_shift"]:
+		(m.next_pass as ShaderMaterial).set_shader_parameter(k, v)
 
 
 static func apply(root: Node, mat: ShaderMaterial) -> void:
