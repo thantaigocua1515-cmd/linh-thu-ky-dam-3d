@@ -10,5 +10,29 @@
   "refine": "01a23193-e0c2-775a-aeae-9c902517d121",
   "rig": "01a23194-7a58-77b6-91ba-50db5e57bfe7",
   "anim": "01a23194-f903-70df-928f-c6d29898527a"
+ },
+ "hero_nu": {
+  "preview": "01a23202-ee11-736a-ad40-616e7a697f75",
+  "refine": "01a23205-0732-7569-8ac6-b7bc79ad7fa0",
+  "rig": "01a23205-cc00-70ce-8ddc-50f2a7a26cb2",
+  "anim": "01a23206-3c95-75a2-bb75-2852f14a5db4"
+ },
+ "linhho": {
+  "preview": "01a23203-0f81-745a-9292-d57d51e792a8",
+  "refine": "01a23205-21ea-71a2-9fbe-573863aa0127",
+  "rig": "01a23205-dec1-75ab-975c-80e4880fc607",
+  "anim": "01a23206-6703-7599-8423-facd84e87fc6"
+ },
+ "viemlang": {
+  "preview": "01a23203-17a7-74a5-b84c-46e6fbef0546",
+  "refine": "01a23205-2a91-71f1-b70f-eebe0984dabd",
+  "rig": "01a23205-e3f8-71ad-b421-674d668b57b6",
+  "anim": "01a23206-6b51-735d-9f04-732bc231920a"
+ },
+ "thanhloc": {
+  "preview": "01a23203-280e-70d7-8193-2a8112dc439a",
+  "refine": "01a23205-4725-71a9-acae-6394cf07d9e1",
+  "rig": "01a23206-1068-75a9-80db-1ced1fcce170",
+  "anim": "01a23206-e719-70ed-8e8a-b2f6b90e4402"
  }
 }
