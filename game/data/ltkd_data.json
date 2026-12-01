@@ -1,0 +1,3733 @@
+{
+ "species": [
+  {
+   "id": "linhho",
+   "name": "Linh Hồ",
+   "element": "Phong",
+   "biome": "bamboo",
+   "desc": "Hồ ly ba đuôi lam ngọc, sừng pha lê hút linh khí trời đất.",
+   "trait": "Nhanh nhẹn, chí mạng cao",
+   "base": {
+    "hp": 70,
+    "atk": 21,
+    "def": 9,
+    "spd": 8.2,
+    "crit": 0.18
+   },
+   "ranged": true,
+   "range": 7,
+   "attackRate": 1.1,
+   "skill": {
+    "name": "Hồ Hỏa Tam Vĩ",
+    "kind": "bolt",
+    "power": 2.4,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Ba quả cầu lửa xanh bay theo mục tiêu"
+   },
+   "mount": {
+    "speed": 1.55,
+    "terrain": null
+   },
+   "produce": "phongVu",
+   "catchRate": 0.32,
+   "rarity": 4,
+   "size": 1.6,
+   "color": "#6fd8ff",
+   "aggressive": false
+  },
+  {
+   "id": "truchung",
+   "name": "Trúc Hùng",
+   "element": "Mộc",
+   "biome": "bamboo",
+   "desc": "Gấu trúc khoác giáp ngọc bích, sức trâu, cõng cả gánh trúc chạy băng rừng.",
+   "trait": "Máu trâu, phòng thủ dày",
+   "base": {
+    "hp": 150,
+    "atk": 15,
+    "def": 20,
+    "spd": 5.2,
+    "crit": 0.05
+   },
+   "ranged": false,
+   "range": 1.8,
+   "attackRate": 0.8,
+   "skill": {
+    "name": "Trúc Lâm Hộ Thể",
+    "kind": "shield",
+    "power": 0.5,
+    "cd": 10,
+    "radius": 4,
+    "desc": "Tạo khiên ngọc cho cả đội"
+   },
+   "mount": {
+    "speed": 1.3,
+    "terrain": null
+   },
+   "produce": "linhThao",
+   "catchRate": 0.45,
+   "rarity": 2,
+   "size": 2.1,
+   "color": "#7be08a",
+   "aggressive": false
+  },
+  {
+   "id": "loiung",
+   "name": "Lôi Ưng",
+   "element": "Lôi",
+   "biome": "volcano",
+   "desc": "Đại bàng sấm sét, mỗi cú vỗ cánh là một tia chớp tím.",
+   "trait": "Bay lượn, sát thương bùng nổ",
+   "base": {
+    "hp": 85,
+    "atk": 25,
+    "def": 8,
+    "spd": 7.4,
+    "crit": 0.14
+   },
+   "ranged": true,
+   "range": 8,
+   "attackRate": 0.9,
+   "skill": {
+    "name": "Cửu Thiên Lôi",
+    "kind": "chain",
+    "power": 2,
+    "cd": 7,
+    "radius": 6,
+    "desc": "Sét lan qua nhiều mục tiêu"
+   },
+   "mount": {
+    "speed": 1.8,
+    "terrain": "fly"
+   },
+   "produce": "phongVu",
+   "catchRate": 0.22,
+   "rarity": 4,
+   "size": 2,
+   "color": "#c78bff",
+   "aggressive": true,
+   "fly": true
+  },
+  {
+   "id": "thanhloc",
+   "name": "Thanh Lộc",
+   "element": "Mộc",
+   "biome": "bamboo",
+   "desc": "Hươu ngọc với gạc hoa anh đào phát sáng, nơi nó qua cỏ mọc xanh.",
+   "trait": "Chữa lành đồng đội",
+   "base": {
+    "hp": 95,
+    "atk": 14,
+    "def": 12,
+    "spd": 7,
+    "crit": 0.06
+   },
+   "ranged": true,
+   "range": 6.5,
+   "attackRate": 1,
+   "skill": {
+    "name": "Xuân Hoa Hồi Sinh",
+    "kind": "heal",
+    "power": 0.35,
+    "cd": 9,
+    "radius": 6,
+    "desc": "Hồi máu cho người chơi và đồng đội"
+   },
+   "mount": {
+    "speed": 1.5,
+    "terrain": null
+   },
+   "produce": "linhThao",
+   "catchRate": 0.35,
+   "rarity": 3,
+   "size": 1.9,
+   "color": "#9ff0c8",
+   "aggressive": false
+  },
+  {
+   "id": "phongthu",
+   "name": "Phong Thử",
+   "element": "Phong",
+   "biome": "bamboo",
+   "desc": "Sóc bay nhỏ xíu cưỡi dải gió, tinh nghịch và cực nhanh.",
+   "trait": "Tốc độ đánh cực nhanh",
+   "base": {
+    "hp": 55,
+    "atk": 13,
+    "def": 7,
+    "spd": 9.5,
+    "crit": 0.12
+   },
+   "ranged": false,
+   "range": 1.6,
+   "attackRate": 2.1,
+   "skill": {
+    "name": "Toàn Phong Trảm",
+    "kind": "dash",
+    "power": 1.8,
+    "cd": 5,
+    "radius": 2.2,
+    "desc": "Lao xuyên kẻ địch như cơn lốc"
+   },
+   "mount": null,
+   "produce": "phongVu",
+   "catchRate": 0.6,
+   "rarity": 1,
+   "size": 1,
+   "color": "#a8ffd8",
+   "aggressive": false,
+   "fly": true
+  },
+  {
+   "id": "docthiem",
+   "name": "Độc Thiềm",
+   "element": "Độc",
+   "biome": "swamp",
+   "desc": "Cóc độc ngậm đồng xu vàng, mụn độc phát quang trong đêm.",
+   "trait": "Gây độc theo thời gian",
+   "base": {
+    "hp": 100,
+    "atk": 17,
+    "def": 13,
+    "spd": 5,
+    "crit": 0.08
+   },
+   "ranged": true,
+   "range": 6,
+   "attackRate": 0.9,
+   "skill": {
+    "name": "Vạn Độc Vũ",
+    "kind": "rain",
+    "power": 1.6,
+    "cd": 8,
+    "radius": 4,
+    "desc": "Mưa độc xuống một vùng"
+   },
+   "mount": null,
+   "produce": "docDich",
+   "catchRate": 0.5,
+   "rarity": 2,
+   "size": 1.4,
+   "color": "#b6ff5c",
+   "aggressive": true
+  },
+  {
+   "id": "thuymang",
+   "name": "Thủy Mãng",
+   "element": "Thủy",
+   "biome": "swamp",
+   "desc": "Long mãng vảy lam, vây làm từ nước chảy, bơi băng đầm lầy độc.",
+   "trait": "Bơi trên nước độc",
+   "base": {
+    "hp": 110,
+    "atk": 19,
+    "def": 12,
+    "spd": 6.6,
+    "crit": 0.08
+   },
+   "ranged": true,
+   "range": 7,
+   "attackRate": 1,
+   "skill": {
+    "name": "Thủy Long Ba",
+    "kind": "nova",
+    "power": 2,
+    "cd": 7,
+    "radius": 4.5,
+    "desc": "Sóng nước quét quanh thân"
+   },
+   "mount": {
+    "speed": 1.45,
+    "terrain": "water"
+   },
+   "produce": "thuyChau",
+   "catchRate": 0.3,
+   "rarity": 3,
+   "size": 1.9,
+   "color": "#4fb8ff",
+   "aggressive": false
+  },
+  {
+   "id": "linhdang",
+   "name": "Linh Đăng",
+   "element": "Quang",
+   "biome": "swamp",
+   "desc": "Hồn đèn lồng giấy lạc giữa đầm, ngọn lửa ma xanh biết cười.",
+   "trait": "Phép thuật mạnh, thân yếu",
+   "base": {
+    "hp": 60,
+    "atk": 24,
+    "def": 6,
+    "spd": 6.2,
+    "crit": 0.1
+   },
+   "ranged": true,
+   "range": 8.5,
+   "attackRate": 0.8,
+   "skill": {
+    "name": "Quang Minh Chú",
+    "kind": "bolt",
+    "power": 2.8,
+    "cd": 6,
+    "radius": 1.4,
+    "desc": "Luồng sáng thiêu đốt tà vật"
+   },
+   "mount": null,
+   "produce": "quangTinh",
+   "catchRate": 0.42,
+   "rarity": 2,
+   "size": 1.2,
+   "color": "#9fdcff",
+   "aggressive": false,
+   "fly": true
+  },
+  {
+   "id": "docdiep",
+   "name": "Độc Điệp",
+   "element": "Độc",
+   "biome": "swamp",
+   "desc": "Bướm đêm khổng lồ rắc phấn độc lấp lánh như sao.",
+   "trait": "Làm chậm kẻ địch",
+   "base": {
+    "hp": 75,
+    "atk": 18,
+    "def": 9,
+    "spd": 7.6,
+    "crit": 0.1
+   },
+   "ranged": true,
+   "range": 7,
+   "attackRate": 1.2,
+   "skill": {
+    "name": "Mê Hồn Phấn",
+    "kind": "nova",
+    "power": 1.5,
+    "cd": 6,
+    "radius": 5,
+    "desc": "Phấn độc làm chậm và gây sát thương"
+   },
+   "mount": null,
+   "produce": "docDich",
+   "catchRate": 0.4,
+   "rarity": 3,
+   "size": 1.6,
+   "color": "#ff5cd6",
+   "aggressive": true,
+   "fly": true
+  },
+  {
+   "id": "ngacthu",
+   "name": "Ngạc Thú",
+   "element": "Thủy",
+   "biome": "swamp",
+   "desc": "Cá sấu giáp đá rêu, trên lưng nở hoa sen, thong dong lội đầm.",
+   "trait": "Phòng thủ cao, lội nước",
+   "base": {
+    "hp": 140,
+    "atk": 18,
+    "def": 19,
+    "spd": 4.8,
+    "crit": 0.05
+   },
+   "ranged": false,
+   "range": 2,
+   "attackRate": 0.7,
+   "skill": {
+    "name": "Sen Thạch Giáp",
+    "kind": "shield",
+    "power": 0.6,
+    "cd": 11,
+    "radius": 4,
+    "desc": "Giáp đá sen bảo vệ đồng đội"
+   },
+   "mount": {
+    "speed": 1.25,
+    "terrain": "water"
+   },
+   "produce": "thuyChau",
+   "catchRate": 0.38,
+   "rarity": 3,
+   "size": 2.2,
+   "color": "#7fbf8a",
+   "aggressive": false
+  },
+  {
+   "id": "hoakylan",
+   "name": "Hỏa Kỳ Lân",
+   "element": "Hỏa",
+   "biome": "volcano",
+   "desc": "Thần thú kỳ lân vảy đỏ, bờm lửa vàng, móng giẫm lên dung nham.",
+   "trait": "Thần thú, đi trên dung nham",
+   "base": {
+    "hp": 120,
+    "atk": 26,
+    "def": 15,
+    "spd": 7.2,
+    "crit": 0.12
+   },
+   "ranged": false,
+   "range": 2.2,
+   "attackRate": 1,
+   "skill": {
+    "name": "Kỳ Lân Liệt Diễm",
+    "kind": "nova",
+    "power": 2.6,
+    "cd": 8,
+    "radius": 5,
+    "desc": "Bùng nổ lửa thiêng quanh thân"
+   },
+   "mount": {
+    "speed": 1.65,
+    "terrain": "lava"
+   },
+   "produce": "hoaTinh",
+   "catchRate": 0.16,
+   "rarity": 5,
+   "size": 2.3,
+   "color": "#ff5a3a",
+   "aggressive": true
+  },
+  {
+   "id": "nhamquy",
+   "name": "Nham Quy",
+   "element": "Thổ",
+   "biome": "volcano",
+   "desc": "Rùa đá núi lửa, mai có miệng núi lửa nhỏ phun khói.",
+   "trait": "Thành trì di động",
+   "base": {
+    "hp": 170,
+    "atk": 14,
+    "def": 24,
+    "spd": 3.8,
+    "crit": 0.04
+   },
+   "ranged": false,
+   "range": 1.9,
+   "attackRate": 0.6,
+   "skill": {
+    "name": "Địa Chấn",
+    "kind": "nova",
+    "power": 1.9,
+    "cd": 9,
+    "radius": 5.5,
+    "desc": "Dậm đất gây chấn động"
+   },
+   "mount": {
+    "speed": 1.1,
+    "terrain": "lava"
+   },
+   "produce": "khoangThach",
+   "catchRate": 0.42,
+   "rarity": 2,
+   "size": 2,
+   "color": "#ff9a4a",
+   "aggressive": false
+  },
+  {
+   "id": "viemlang",
+   "name": "Viêm Lang",
+   "element": "Hỏa",
+   "biome": "volcano",
+   "desc": "Sói lửa lông đen, bờm cháy rực, săn mồi theo bầy.",
+   "trait": "Tấn công dồn dập",
+   "base": {
+    "hp": 95,
+    "atk": 23,
+    "def": 10,
+    "spd": 8.4,
+    "crit": 0.15
+   },
+   "ranged": false,
+   "range": 1.8,
+   "attackRate": 1.5,
+   "skill": {
+    "name": "Liệt Hỏa Trảo",
+    "kind": "dash",
+    "power": 2.2,
+    "cd": 5,
+    "radius": 2.4,
+    "desc": "Lao tới cào xé bằng vuốt lửa"
+   },
+   "mount": {
+    "speed": 1.6,
+    "terrain": null
+   },
+   "produce": "hoaTinh",
+   "catchRate": 0.34,
+   "rarity": 3,
+   "size": 1.8,
+   "color": "#ff8a2e",
+   "aggressive": true
+  },
+  {
+   "id": "hoatuoc",
+   "name": "Hỏa Tước",
+   "element": "Hỏa",
+   "biome": "volcano",
+   "desc": "Phượng hoàng con tròn vo bằng lông lửa, đuôi như than hồng.",
+   "trait": "Bắn cầu lửa tầm xa",
+   "base": {
+    "hp": 65,
+    "atk": 20,
+    "def": 7,
+    "spd": 7.8,
+    "crit": 0.12
+   },
+   "ranged": true,
+   "range": 8,
+   "attackRate": 1.3,
+   "skill": {
+    "name": "Phượng Hỏa Vũ",
+    "kind": "rain",
+    "power": 1.9,
+    "cd": 7,
+    "radius": 4,
+    "desc": "Mưa lông vũ lửa"
+   },
+   "mount": null,
+   "produce": "hoaTinh",
+   "catchRate": 0.5,
+   "rarity": 2,
+   "size": 1.2,
+   "color": "#ffb03a",
+   "aggressive": false,
+   "fly": true
+  },
+  {
+   "id": "tinhthach",
+   "name": "Tinh Thạch",
+   "element": "Kim",
+   "biome": "volcano",
+   "desc": "Tê tê vảy thạch anh tím, cuộn tròn lăn như quả cầu pha lê.",
+   "trait": "Phản đòn, giáp tinh thể",
+   "base": {
+    "hp": 115,
+    "atk": 18,
+    "def": 22,
+    "spd": 5.6,
+    "crit": 0.09
+   },
+   "ranged": false,
+   "range": 1.8,
+   "attackRate": 0.9,
+   "skill": {
+    "name": "Tinh Thể Lăn",
+    "kind": "dash",
+    "power": 2,
+    "cd": 6,
+    "radius": 2.6,
+    "desc": "Cuộn tròn lăn xuyên đội hình địch"
+   },
+   "mount": null,
+   "produce": "quangTinh",
+   "catchRate": 0.3,
+   "rarity": 4,
+   "size": 1.6,
+   "color": "#c79bff",
+   "aggressive": false
+  },
+  {
+   "id": "boss_truc",
+   "name": "Trúc Long Vương",
+   "element": "Mộc",
+   "biome": "bamboo",
+   "desc": "Long vương ngọc trúc canh giữ Trúc Lâm Bí Cảnh.",
+   "trait": "Trùm",
+   "base": {
+    "hp": 1400,
+    "atk": 30,
+    "def": 22,
+    "spd": 4.5,
+    "crit": 0.1
+   },
+   "ranged": true,
+   "range": 10,
+   "attackRate": 0.7,
+   "skill": {
+    "name": "Vạn Trúc Xuyên Tâm",
+    "kind": "rain",
+    "power": 2.2,
+    "cd": 5,
+    "radius": 5,
+    "desc": ""
+   },
+   "mount": null,
+   "produce": "linhThao",
+   "catchRate": 0,
+   "rarity": 5,
+   "size": 5.5,
+   "color": "#5ee07a",
+   "aggressive": true,
+   "boss": true
+  },
+  {
+   "id": "boss_dam",
+   "name": "Tam Đầu Độc Xà",
+   "element": "Độc",
+   "biome": "swamp",
+   "desc": "Mãng xà ba đầu chúa tể Độc Chiểu Huyệt.",
+   "trait": "Trùm",
+   "base": {
+    "hp": 1900,
+    "atk": 34,
+    "def": 26,
+    "spd": 4.2,
+    "crit": 0.1
+   },
+   "ranged": true,
+   "range": 10,
+   "attackRate": 0.8,
+   "skill": {
+    "name": "Độc Vụ Thiên La",
+    "kind": "nova",
+    "power": 2.2,
+    "cd": 5,
+    "radius": 6,
+    "desc": ""
+   },
+   "mount": null,
+   "produce": "docDich",
+   "catchRate": 0,
+   "rarity": 5,
+   "size": 5.8,
+   "color": "#c45cff",
+   "aggressive": true,
+   "boss": true
+  },
+  {
+   "id": "boss_lua",
+   "name": "Viêm Đế Phượng",
+   "element": "Hỏa",
+   "biome": "volcano",
+   "desc": "Phượng hoàng dung nham ngự trên Hỏa Diệm Sơn.",
+   "trait": "Trùm",
+   "base": {
+    "hp": 2600,
+    "atk": 40,
+    "def": 30,
+    "spd": 5,
+    "crit": 0.12
+   },
+   "ranged": true,
+   "range": 11,
+   "attackRate": 0.9,
+   "skill": {
+    "name": "Thiên Hỏa Lạc",
+    "kind": "rain",
+    "power": 2.4,
+    "cd": 4.5,
+    "radius": 5.5,
+    "desc": ""
+   },
+   "mount": null,
+   "produce": "hoaTinh",
+   "catchRate": 0,
+   "rarity": 5,
+   "size": 6.2,
+   "color": "#ff6a2a",
+   "aggressive": true,
+   "boss": true,
+   "fly": true
+  }
+ ],
+ "elementColor": {
+  "Kim": "#f5e6a8",
+  "Mộc": "#5ee07a",
+  "Thủy": "#4fb8ff",
+  "Hỏa": "#ff7a2e",
+  "Thổ": "#d0a060",
+  "Lôi": "#c78bff",
+  "Phong": "#8ff5d8",
+  "Độc": "#c45cff",
+  "Quang": "#fff3a0"
+ },
+ "resourceName": {
+  "linhThao": "Linh Thảo",
+  "thuyChau": "Thủy Châu",
+  "hoaTinh": "Hỏa Tinh",
+  "khoangThach": "Khoáng Thạch",
+  "phongVu": "Phong Vũ",
+  "docDich": "Độc Dịch",
+  "quangTinh": "Quang Tinh"
+ },
+ "resourceColor": {
+  "linhThao": "#6fe38a",
+  "thuyChau": "#5cc4ff",
+  "hoaTinh": "#ff8a3a",
+  "khoangThach": "#d8b27a",
+  "phongVu": "#9ff7de",
+  "docDich": "#c86bff",
+  "quangTinh": "#fff09a"
+ },
+ "skills": {
+  "linhho": [
+   {
+    "id": "lh1",
+    "name": "Hồ Hỏa Tam Vĩ",
+    "kind": "bolt",
+    "unlock": 1,
+    "power": 2.4,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Ba quả cầu hồ hỏa lam bay theo mục tiêu",
+    "fx": {
+     "cast": "fire/spirit-flame",
+     "hit": "explosions/plasma-explosion",
+     "scale": 0.6
+    },
+    "hits": 3
+   },
+   {
+    "id": "lh5",
+    "name": "Hồ Ảnh Phân Thân",
+    "kind": "buff",
+    "unlock": 4,
+    "power": 0,
+    "cd": 12,
+    "radius": 6,
+    "desc": "Tách ra ảo ảnh, cả đội tăng 25% công",
+    "fx": {
+     "cast": "arcane/blink-out",
+     "status": "status/haste"
+    }
+   },
+   {
+    "id": "lh2",
+    "name": "Phong Ảnh Bộ",
+    "kind": "dash",
+    "unlock": 8,
+    "power": 2,
+    "cd": 7,
+    "radius": 2.4,
+    "desc": "Hóa gió lướt xuyên kẻ địch, để lại vệt chém",
+    "fx": {
+     "self": "status/haste",
+     "hit": "melee/double-slash",
+     "scale": 0.8
+    }
+   },
+   {
+    "id": "lh6",
+    "name": "Mị Hồn Đoạt Phách",
+    "kind": "strike",
+    "unlock": 12,
+    "power": 2.6,
+    "cd": 9,
+    "radius": 2.2,
+    "desc": "Rút hồn phách mục tiêu, khiến nó choáng váng",
+    "fx": {
+     "area": "shadow/soul-drain",
+     "hit": "arcane/mana-burst",
+     "scale": 1
+    },
+    "status": "stun"
+   },
+   {
+    "id": "lh3",
+    "name": "Mê Hồn Ảo Cảnh",
+    "kind": "vortex",
+    "unlock": 16,
+    "power": 1.6,
+    "cd": 11,
+    "radius": 4,
+    "desc": "Ảo cảnh hút kẻ địch vào giữa và làm choáng",
+    "fx": {
+     "area": "arcane/rune-circle",
+     "hit": "explosions/implosion",
+     "status": "status/confused"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "lh7",
+    "name": "Phong Nhận Liên Hoàn",
+    "kind": "bolt",
+    "unlock": 20,
+    "power": 2.8,
+    "cd": 8,
+    "radius": 1.2,
+    "desc": "Sáu lưỡi gió xoáy chém liên hoàn",
+    "fx": {
+     "cast": "arcane/spell-charge",
+     "hit": "melee/dagger-flurry",
+     "scale": 0.8
+    },
+    "hits": 6
+   },
+   {
+    "id": "lh4",
+    "name": "Cửu Vĩ Thiên Hồ",
+    "kind": "rain",
+    "unlock": 25,
+    "power": 3.4,
+    "cd": 16,
+    "radius": 5,
+    "desc": "Tuyệt kỹ: mưa sao băng hồ hỏa trút xuống cả vùng",
+    "fx": {
+     "cast": "arcane/magic-circle-cast",
+     "area": "arcane/star-fall",
+     "hit": "explosions/plasma-explosion",
+     "scale": 1.3
+    },
+    "hits": 9
+   },
+   {
+    "id": "lh8",
+    "name": "Thiên Hồ Hóa Thân",
+    "kind": "nova",
+    "unlock": 30,
+    "power": 3.8,
+    "cd": 18,
+    "radius": 7,
+    "desc": "Chân thân: hóa Cửu Vĩ Thiên Hồ, cuồng phong quét sạch cả vùng",
+    "fx": {
+     "cast": "arcane/spell-charge",
+     "area": "nature/tornado",
+     "hit": "arcane/mana-burst",
+     "scale": 1.5,
+     "tint": "#bfe8ff"
+    },
+    "status": "stun"
+   }
+  ],
+  "truchung": [
+   {
+    "id": "th1",
+    "name": "Trúc Lâm Hộ Thể",
+    "kind": "shield",
+    "unlock": 1,
+    "power": 0.5,
+    "cd": 10,
+    "radius": 4,
+    "desc": "Khiên ngọc trúc bảo vệ cả đội",
+    "fx": {
+     "self": "nature/leaf-storm",
+     "status": "holy/divine-shield"
+    }
+   },
+   {
+    "id": "th5",
+    "name": "Trúc Côn Tảo Địa",
+    "kind": "nova",
+    "unlock": 4,
+    "power": 1.6,
+    "cd": 7,
+    "radius": 3.2,
+    "desc": "Quét gậy trúc sát đất, làm chậm kẻ địch",
+    "fx": {
+     "hit": "melee/spear-sweep",
+     "area": "impacts/ground-slam",
+     "scale": 0.9
+    },
+    "status": "slow"
+   },
+   {
+    "id": "th2",
+    "name": "Bá Vương Trảm",
+    "kind": "strike",
+    "unlock": 8,
+    "power": 2.4,
+    "cd": 7,
+    "radius": 2.4,
+    "desc": "Vung gánh trúc đập mạnh xuống mục tiêu",
+    "fx": {
+     "hit": "melee/heavy-cleave",
+     "area": "impacts/ground-slam",
+     "scale": 1.1
+    }
+   },
+   {
+    "id": "th6",
+    "name": "Hùng Bá Nộ Hống",
+    "kind": "buff",
+    "unlock": 12,
+    "power": 0,
+    "cd": 13,
+    "radius": 6,
+    "desc": "Gầm vang núi rừng, cả đội nổi cuồng nộ",
+    "fx": {
+     "cast": "status/rage",
+     "status": "status/rage"
+    }
+   },
+   {
+    "id": "th3",
+    "name": "Thanh Trúc Lao",
+    "kind": "nova",
+    "unlock": 16,
+    "power": 1.8,
+    "cd": 11,
+    "radius": 4.5,
+    "desc": "Măng trúc đâm lên trói chân kẻ địch xung quanh",
+    "fx": {
+     "area": "nature/thorns",
+     "hit": "nature/root-snare",
+     "status": "status/slowed"
+    },
+    "status": "slow"
+   },
+   {
+    "id": "th7",
+    "name": "Trúc Tiễn Loạn Vũ",
+    "kind": "rain",
+    "unlock": 20,
+    "power": 2.6,
+    "cd": 11,
+    "radius": 4.5,
+    "desc": "Trúc nhọn như mưa tên cắm xuống",
+    "fx": {
+     "area": "nature/leaf-storm",
+     "hit": "nature/earth-spike",
+     "scale": 1
+    },
+    "hits": 8
+   },
+   {
+    "id": "th4",
+    "name": "Vạn Trúc Thiên Lôi Chấn",
+    "kind": "quake",
+    "unlock": 25,
+    "power": 3.2,
+    "cd": 15,
+    "radius": 7,
+    "desc": "Tuyệt kỹ: dậm đất, địa chấn xé toạc mặt đất phía trước",
+    "fx": {
+     "cast": "impacts/ground-slam",
+     "area": "nature/quake",
+     "hit": "nature/earth-spike",
+     "scale": 1.4
+    },
+    "status": "stun"
+   },
+   {
+    "id": "th8",
+    "name": "Thái Sơn Áp Đỉnh",
+    "kind": "strike",
+    "unlock": 30,
+    "power": 4,
+    "cd": 18,
+    "radius": 4,
+    "desc": "Chân thân: nhảy vọt lên trời, giáng xuống như núi Thái Sơn",
+    "fx": {
+     "cast": "impacts/heavy-landing",
+     "area": "nature/boulder",
+     "hit": "melee/hammer-smash",
+     "scale": 1.5
+    },
+    "status": "stun",
+    "hits": 2
+   }
+  ],
+  "loiung": [
+   {
+    "id": "lu1",
+    "name": "Cửu Thiên Lôi",
+    "kind": "chain",
+    "unlock": 1,
+    "power": 2,
+    "cd": 7,
+    "radius": 6,
+    "desc": "Sét lan qua nhiều mục tiêu",
+    "fx": {
+     "cast": "lightning/charge-up",
+     "hit": "lightning/zap-hit"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "lu5",
+    "name": "Lôi Dực Trảm",
+    "kind": "dash",
+    "unlock": 4,
+    "power": 1.9,
+    "cd": 6,
+    "radius": 2.4,
+    "desc": "Sải cánh tích điện lao xuyên đội hình",
+    "fx": {
+     "self": "lightning/electrified",
+     "hit": "melee/claw-swipe",
+     "scale": 0.9
+    }
+   },
+   {
+    "id": "lu2",
+    "name": "Lôi Vũ Tiễn",
+    "kind": "bolt",
+    "unlock": 8,
+    "power": 2.2,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Bắn loạt lông vũ sét",
+    "fx": {
+     "cast": "holy/feather-burst",
+     "hit": "lightning/zap-hit",
+     "scale": 0.7
+    },
+    "hits": 4
+   },
+   {
+    "id": "lu6",
+    "name": "Lôi Quang Xạ",
+    "kind": "beam",
+    "unlock": 12,
+    "power": 2.6,
+    "cd": 9,
+    "radius": 1.4,
+    "desc": "Tia lôi quang xuyên thẳng mọi kẻ cản đường",
+    "fx": {
+     "cast": "arcane/arcane-beam",
+     "hit": "lightning/zap-hit",
+     "tint": "#d0a8ff"
+    },
+    "hits": 3,
+    "status": "stun"
+   },
+   {
+    "id": "lu3",
+    "name": "Lôi Đình Kích",
+    "kind": "strike",
+    "unlock": 16,
+    "power": 3,
+    "cd": 10,
+    "radius": 2.6,
+    "desc": "Gọi một cột sét lớn đánh thẳng vào mục tiêu",
+    "fx": {
+     "area": "lightning/lightning-strike",
+     "hit": "lightning/thunderclap",
+     "scale": 1.2
+    },
+    "status": "stun"
+   },
+   {
+    "id": "lu7",
+    "name": "Lôi Cầu Phong Bạo",
+    "kind": "vortex",
+    "unlock": 20,
+    "power": 2.4,
+    "cd": 12,
+    "radius": 4,
+    "desc": "Cầu sét hút kẻ địch vào rồi nổ tung",
+    "fx": {
+     "area": "lightning/ball-lightning",
+     "hit": "lightning/thunderclap"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "lu4",
+    "name": "Thiên Phạt Lôi Vân",
+    "kind": "rain",
+    "unlock": 25,
+    "power": 3.6,
+    "cd": 16,
+    "radius": 5.5,
+    "desc": "Tuyệt kỹ: mây sấm phủ trời, sét giáng liên hồi",
+    "fx": {
+     "cast": "lightning/ball-lightning",
+     "area": "lightning/lightning-strike",
+     "hit": "lightning/thunderclap",
+     "scale": 1.1
+    },
+    "hits": 7,
+    "status": "stun"
+   },
+   {
+    "id": "lu8",
+    "name": "Cửu Tiêu Lôi Kiếp",
+    "kind": "rain",
+    "unlock": 30,
+    "power": 4,
+    "cd": 18,
+    "radius": 6,
+    "desc": "Chân thân: mây lôi kiếp giáng mười hai đạo thiên lôi",
+    "fx": {
+     "cast": "lightning/charge-up",
+     "area": "lightning/storm-cloud",
+     "hit": "lightning/lightning-strike",
+     "scale": 1.3
+    },
+    "hits": 12,
+    "status": "stun"
+   }
+  ],
+  "thanhloc": [
+   {
+    "id": "tl1",
+    "name": "Xuân Hoa Hồi Sinh",
+    "kind": "heal",
+    "unlock": 1,
+    "power": 0.35,
+    "cd": 9,
+    "radius": 6,
+    "desc": "Hồi máu cho người chơi và đồng đội",
+    "fx": {
+     "area": "holy/heal-aoe",
+     "status": "holy/heal"
+    }
+   },
+   {
+    "id": "tl5",
+    "name": "Lộc Minh Thanh Âm",
+    "kind": "shield",
+    "unlock": 4,
+    "power": 0.4,
+    "cd": 10,
+    "radius": 5,
+    "desc": "Tiếng hươu ngân tạo khiên hoa cho đồng đội",
+    "fx": {
+     "self": "holy/halo",
+     "status": "holy/divine-shield"
+    }
+   },
+   {
+    "id": "tl2",
+    "name": "Đằng La Tiên",
+    "kind": "beam",
+    "unlock": 8,
+    "power": 2,
+    "cd": 7,
+    "radius": 1.4,
+    "desc": "Roi dây leo quất thẳng, xuyên qua hàng địch",
+    "fx": {
+     "cast": "nature/vine-whip",
+     "hit": "nature/root-snare"
+    },
+    "status": "slow"
+   },
+   {
+    "id": "tl6",
+    "name": "Hoa Đằng Triền",
+    "kind": "vortex",
+    "unlock": 12,
+    "power": 1.6,
+    "cd": 11,
+    "radius": 4,
+    "desc": "Dây hoa trói chặt kẻ địch lại một chỗ",
+    "fx": {
+     "area": "nature/root-snare",
+     "hit": "nature/vine-whip"
+    },
+    "status": "slow"
+   },
+   {
+    "id": "tl3",
+    "name": "Anh Đào Phúc Lành",
+    "kind": "buff",
+    "unlock": 16,
+    "power": 0.3,
+    "cd": 14,
+    "radius": 7,
+    "desc": "Ban phúc tăng công và tốc cả đội trong 8 giây",
+    "fx": {
+     "area": "nature/healing-bloom",
+     "status": "holy/blessing"
+    }
+   },
+   {
+    "id": "tl7",
+    "name": "Linh Lộc Thánh Quang",
+    "kind": "strike",
+    "unlock": 20,
+    "power": 2.8,
+    "cd": 10,
+    "radius": 2.8,
+    "desc": "Gạc hoa phóng thánh quang xuống mục tiêu",
+    "fx": {
+     "area": "holy/holy-pillar",
+     "hit": "nature/healing-bloom",
+     "scale": 1.1,
+     "tint": "#d8ffc8"
+    }
+   },
+   {
+    "id": "tl4",
+    "name": "Thần Mộc Trường Sinh",
+    "kind": "heal",
+    "unlock": 25,
+    "power": 0.75,
+    "cd": 20,
+    "radius": 8,
+    "desc": "Tuyệt kỹ: cột sáng thần mộc hồi phần lớn máu và giải độc",
+    "fx": {
+     "cast": "nature/healing-bloom",
+     "area": "holy/holy-pillar",
+     "status": "holy/heal",
+     "scale": 1.3
+    }
+   },
+   {
+    "id": "tl8",
+    "name": "Vạn Mộc Hồi Xuân",
+    "kind": "heal",
+    "unlock": 30,
+    "power": 0.9,
+    "cd": 22,
+    "radius": 9,
+    "desc": "Chân thân: hồi sinh khí trời đất, hồi gần đầy máu cả đội",
+    "fx": {
+     "cast": "holy/resurrection",
+     "area": "holy/heal-aoe",
+     "status": "holy/blessing",
+     "scale": 1.4
+    }
+   }
+  ],
+  "phongthu": [
+   {
+    "id": "pt1",
+    "name": "Toàn Phong Trảm",
+    "kind": "dash",
+    "unlock": 1,
+    "power": 1.8,
+    "cd": 5,
+    "radius": 2.2,
+    "desc": "Lao xuyên kẻ địch như cơn lốc",
+    "fx": {
+     "self": "status/haste",
+     "hit": "melee/spin-slash"
+    }
+   },
+   {
+    "id": "pt5",
+    "name": "Tật Phong Bộ",
+    "kind": "buff",
+    "unlock": 4,
+    "power": 0,
+    "cd": 11,
+    "radius": 6,
+    "desc": "Gió lành thổi qua, đội tăng công và tốc",
+    "fx": {
+     "cast": "nature/tornado",
+     "status": "status/haste"
+    }
+   },
+   {
+    "id": "pt2",
+    "name": "Liên Hoàn Trảo",
+    "kind": "strike",
+    "unlock": 8,
+    "power": 2.2,
+    "cd": 6,
+    "radius": 1.8,
+    "desc": "Cào liên tiếp nhiều nhát",
+    "fx": {
+     "hit": "melee/claw-swipe",
+     "scale": 0.8
+    },
+    "hits": 3
+   },
+   {
+    "id": "pt6",
+    "name": "Phong Đao Loạn Vũ",
+    "kind": "bolt",
+    "unlock": 12,
+    "power": 2.2,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Năm phong đao xoáy cắt mục tiêu",
+    "fx": {
+     "hit": "melee/dagger-flurry",
+     "scale": 0.6
+    },
+    "hits": 5
+   },
+   {
+    "id": "pt3",
+    "name": "Phong Quyển",
+    "kind": "vortex",
+    "unlock": 16,
+    "power": 1.7,
+    "cd": 10,
+    "radius": 3.5,
+    "desc": "Cuồng phong hút kẻ địch vào tâm lốc",
+    "fx": {
+     "area": "nature/tornado",
+     "hit": "impacts/hit-spark"
+    }
+   },
+   {
+    "id": "pt7",
+    "name": "Hồi Toàn Trảm",
+    "kind": "nova",
+    "unlock": 20,
+    "power": 2.4,
+    "cd": 9,
+    "radius": 3.4,
+    "desc": "Xoay tròn như con quay, chém mọi thứ xung quanh",
+    "fx": {
+     "area": "melee/spin-slash",
+     "hit": "impacts/hit-spark",
+     "scale": 1.1
+    }
+   },
+   {
+    "id": "pt4",
+    "name": "Thiên Phong Vạn Nhận",
+    "kind": "nova",
+    "unlock": 25,
+    "power": 3,
+    "cd": 14,
+    "radius": 5.5,
+    "desc": "Tuyệt kỹ: bão lá lưỡi gió quét quanh thân",
+    "fx": {
+     "self": "nature/leaf-storm",
+     "area": "nature/tornado",
+     "hit": "melee/spin-slash",
+     "scale": 1.4
+    }
+   },
+   {
+    "id": "pt8",
+    "name": "Phong Thần Giáng Lâm",
+    "kind": "rain",
+    "unlock": 30,
+    "power": 3.6,
+    "cd": 17,
+    "radius": 6,
+    "desc": "Chân thân: vạn đạo phong nhận từ trời trút xuống",
+    "fx": {
+     "cast": "arcane/spell-charge",
+     "area": "nature/tornado",
+     "hit": "melee/sword-slash",
+     "scale": 1.3,
+     "tint": "#c8fff0"
+    },
+    "hits": 12
+   }
+  ],
+  "docthiem": [
+   {
+    "id": "dt1",
+    "name": "Vạn Độc Vũ",
+    "kind": "rain",
+    "unlock": 1,
+    "power": 1.6,
+    "cd": 8,
+    "radius": 4,
+    "desc": "Mưa độc xuống một vùng",
+    "fx": {
+     "area": "nature/poison-cloud",
+     "hit": "nature/acid-splash"
+    },
+    "status": "poison",
+    "hits": 7
+   },
+   {
+    "id": "dt5",
+    "name": "Độc Bào Bạo",
+    "kind": "bolt",
+    "unlock": 4,
+    "power": 1.8,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Phun ba bọc độc nổ tung khi trúng",
+    "fx": {
+     "hit": "nature/acid-splash",
+     "scale": 0.7
+    },
+    "hits": 3,
+    "status": "poison"
+   },
+   {
+    "id": "dt2",
+    "name": "Độc Tiên Thiệt",
+    "kind": "beam",
+    "unlock": 8,
+    "power": 2,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Lưỡi độc phóng thẳng xuyên mục tiêu",
+    "fx": {
+     "hit": "nature/acid-splash"
+    },
+    "status": "poison"
+   },
+   {
+    "id": "dt6",
+    "name": "Thiềm Minh Chấn",
+    "kind": "nova",
+    "unlock": 12,
+    "power": 1.8,
+    "cd": 10,
+    "radius": 4.5,
+    "desc": "Tiếng ộp chấn động làm choáng xung quanh",
+    "fx": {
+     "area": "water/splash",
+     "hit": "impacts/blunt-hit",
+     "scale": 1.2,
+     "tint": "#d8ff8a"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "dt3",
+    "name": "Độc Chiểu",
+    "kind": "nova",
+    "unlock": 16,
+    "power": 1.6,
+    "cd": 11,
+    "radius": 4.5,
+    "desc": "Hóa đầm độc quanh thân, làm chậm và gây độc",
+    "fx": {
+     "area": "nature/toxic-puddle",
+     "status": "status/poisoned"
+    },
+    "status": "poison"
+   },
+   {
+    "id": "dt7",
+    "name": "Kim Tiền Phệ Hồn",
+    "kind": "strike",
+    "unlock": 20,
+    "power": 2.8,
+    "cd": 11,
+    "radius": 2.4,
+    "desc": "Đồng xu vàng hút hồn, rút máu mục tiêu",
+    "fx": {
+     "area": "shadow/life-steal",
+     "hit": "spawn/coin-drop",
+     "scale": 1
+    },
+    "status": "poison"
+   },
+   {
+    "id": "dt4",
+    "name": "Kim Thiềm Vạn Độc Bạo",
+    "kind": "strike",
+    "unlock": 25,
+    "power": 3.4,
+    "cd": 16,
+    "radius": 5,
+    "desc": "Tuyệt kỹ: nuốt độc khí rồi phun nổ một quả bom độc khổng lồ",
+    "fx": {
+     "cast": "nature/spore-burst",
+     "area": "nature/poison-cloud",
+     "hit": "explosions/dirt-explosion",
+     "scale": 1.3,
+     "tint": "#b6ff5c"
+    },
+    "status": "poison"
+   },
+   {
+    "id": "dt8",
+    "name": "Vạn Độc Quy Tông",
+    "kind": "vortex",
+    "unlock": 30,
+    "power": 3.8,
+    "cd": 18,
+    "radius": 5.5,
+    "desc": "Chân thân: độc vực khổng lồ nuốt chửng kẻ địch",
+    "fx": {
+     "cast": "nature/spore-burst",
+     "area": "shadow/shadow-flames",
+     "hit": "shadow/dark-explosion",
+     "scale": 1.5,
+     "tint": "#b8ff7a"
+    },
+    "status": "poison"
+   }
+  ],
+  "thuymang": [
+   {
+    "id": "tm1",
+    "name": "Thủy Long Ba",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 2,
+    "cd": 7,
+    "radius": 4.5,
+    "desc": "Sóng nước quét quanh thân",
+    "fx": {
+     "area": "water/wave-crash",
+     "hit": "water/splash"
+    }
+   },
+   {
+    "id": "tm5",
+    "name": "Băng Lăng Tiễn",
+    "kind": "bolt",
+    "unlock": 4,
+    "power": 2,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Ba mũi băng lăng làm chậm mục tiêu",
+    "fx": {
+     "hit": "ice/ice-shatter",
+     "scale": 0.6
+    },
+    "hits": 3,
+    "status": "slow"
+   },
+   {
+    "id": "tm2",
+    "name": "Thủy Tiễn",
+    "kind": "beam",
+    "unlock": 8,
+    "power": 2.2,
+    "cd": 6,
+    "radius": 1.3,
+    "desc": "Phun tia nước áp suất cao",
+    "fx": {
+     "cast": "water/water-jet",
+     "hit": "water/splash"
+    }
+   },
+   {
+    "id": "tm6",
+    "name": "Hàn Băng Địa Thứ",
+    "kind": "quake",
+    "unlock": 12,
+    "power": 2.4,
+    "cd": 10,
+    "radius": 6,
+    "desc": "Gai băng trồi lên thành hàng phía trước",
+    "fx": {
+     "area": "ice/frost-nova",
+     "hit": "ice/ice-spikes",
+     "scale": 1
+    },
+    "status": "slow"
+   },
+   {
+    "id": "tm3",
+    "name": "Toàn Qua",
+    "kind": "vortex",
+    "unlock": 16,
+    "power": 1.8,
+    "cd": 11,
+    "radius": 4,
+    "desc": "Xoáy nước hút kẻ địch, làm chậm",
+    "fx": {
+     "area": "water/whirlpool",
+     "hit": "water/splash"
+    },
+    "status": "slow"
+   },
+   {
+    "id": "tm7",
+    "name": "Thủy Lao Phong Ấn",
+    "kind": "strike",
+    "unlock": 20,
+    "power": 2.6,
+    "cd": 12,
+    "radius": 2.6,
+    "desc": "Đóng băng mục tiêu trong khối hàn băng",
+    "fx": {
+     "area": "ice/freeze",
+     "hit": "ice/snowflake-burst",
+     "scale": 1
+    },
+    "status": "stun"
+   },
+   {
+    "id": "tm4",
+    "name": "Hải Long Quyển Thiên",
+    "kind": "rain",
+    "unlock": 25,
+    "power": 3.4,
+    "cd": 16,
+    "radius": 5,
+    "desc": "Tuyệt kỹ: cột nước phun trào khắp vùng",
+    "fx": {
+     "cast": "water/water-orb",
+     "area": "water/geyser",
+     "hit": "water/splash",
+     "scale": 1.2
+    },
+    "hits": 6
+   },
+   {
+    "id": "tm8",
+    "name": "Băng Hải Long Thần",
+    "kind": "vortex",
+    "unlock": 30,
+    "power": 4,
+    "cd": 19,
+    "radius": 6,
+    "desc": "Chân thân: lốc băng bão tuyết đóng băng cả chiến trường",
+    "fx": {
+     "cast": "water/geyser",
+     "area": "ice/blizzard-vortex",
+     "hit": "ice/frost-nova",
+     "scale": 1.5
+    },
+    "status": "slow"
+   }
+  ],
+  "linhdang": [
+   {
+    "id": "ld1",
+    "name": "Quang Minh Chú",
+    "kind": "bolt",
+    "unlock": 1,
+    "power": 2.8,
+    "cd": 6,
+    "radius": 1.4,
+    "desc": "Luồng sáng thiêu đốt tà vật",
+    "fx": {
+     "cast": "fire/spirit-flame",
+     "hit": "holy/smite",
+     "scale": 0.7
+    }
+   },
+   {
+    "id": "ld5",
+    "name": "Hồn Hỏa Hộ Thân",
+    "kind": "shield",
+    "unlock": 4,
+    "power": 0.4,
+    "cd": 10,
+    "radius": 5,
+    "desc": "Hồn hỏa bọc quanh đồng đội làm khiên",
+    "fx": {
+     "self": "shadow/necro-skulls",
+     "status": "holy/divine-shield",
+     "tint": "#a8e8ff"
+    }
+   },
+   {
+    "id": "ld2",
+    "name": "Hồn Đăng Liên Hoàn",
+    "kind": "bolt",
+    "unlock": 8,
+    "power": 2.4,
+    "cd": 7,
+    "radius": 1.2,
+    "desc": "Thả năm đốm hồn hỏa bay vòng rồi lao vào địch",
+    "fx": {
+     "cast": "arcane/arcane-missiles",
+     "hit": "explosions/plasma-explosion",
+     "scale": 0.5
+    },
+    "hits": 5
+   },
+   {
+    "id": "ld6",
+    "name": "Chiêu Hồn Thủ",
+    "kind": "vortex",
+    "unlock": 12,
+    "power": 1.8,
+    "cd": 11,
+    "radius": 3.6,
+    "desc": "Bàn tay âm hồn trồi lên giữ chặt kẻ địch",
+    "fx": {
+     "area": "shadow/grasping-hands",
+     "hit": "shadow/curse"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "ld3",
+    "name": "Thánh Quang Trụ",
+    "kind": "strike",
+    "unlock": 16,
+    "power": 3,
+    "cd": 10,
+    "radius": 2.8,
+    "desc": "Cột thánh quang giáng xuống mục tiêu",
+    "fx": {
+     "area": "holy/holy-pillar",
+     "hit": "holy/smite",
+     "scale": 1.1
+    }
+   },
+   {
+    "id": "ld7",
+    "name": "U Minh Quang Cầu",
+    "kind": "bolt",
+    "unlock": 20,
+    "power": 3.2,
+    "cd": 9,
+    "radius": 1.4,
+    "desc": "Cầu u minh chậm rãi bay tới rồi nổ tung",
+    "fx": {
+     "cast": "arcane/arcane-orb",
+     "hit": "shadow/dark-explosion",
+     "scale": 0.9
+    },
+    "hits": 2
+   },
+   {
+    "id": "ld4",
+    "name": "Thiên Đăng Diệu Thế",
+    "kind": "nova",
+    "unlock": 25,
+    "power": 3.4,
+    "cd": 16,
+    "radius": 6,
+    "desc": "Tuyệt kỹ: đèn trời bùng sáng như mặt trời, thiêu cháy mọi tà vật",
+    "fx": {
+     "cast": "holy/sunburst",
+     "area": "arcane/mana-burst",
+     "hit": "holy/smite",
+     "scale": 1.5
+    },
+    "status": "burn"
+   },
+   {
+    "id": "ld8",
+    "name": "Bách Quỷ Dạ Hành",
+    "kind": "rain",
+    "unlock": 30,
+    "power": 3.8,
+    "cd": 18,
+    "radius": 6,
+    "desc": "Chân thân: trăm hồn đăng rơi xuống như sao băng",
+    "fx": {
+     "cast": "shadow/hex-sigil",
+     "area": "shadow/eclipse",
+     "hit": "holy/smite",
+     "scale": 1.3
+    },
+    "hits": 12,
+    "status": "burn"
+   }
+  ],
+  "docdiep": [
+   {
+    "id": "dd1",
+    "name": "Mê Hồn Phấn",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 1.5,
+    "cd": 6,
+    "radius": 5,
+    "desc": "Phấn độc làm chậm và gây sát thương",
+    "fx": {
+     "area": "nature/spore-burst",
+     "status": "status/poisoned"
+    },
+    "status": "poison"
+   },
+   {
+    "id": "dd5",
+    "name": "Điệp Lân Hộ Thể",
+    "kind": "shield",
+    "unlock": 4,
+    "power": 0.35,
+    "cd": 10,
+    "radius": 5,
+    "desc": "Phấn lân lấp lánh tạo màn chắn",
+    "fx": {
+     "self": "nature/spore-burst",
+     "status": "holy/divine-shield",
+     "tint": "#ffb8f0"
+    }
+   },
+   {
+    "id": "dd2",
+    "name": "Điệp Ảnh Phi Tiêu",
+    "kind": "bolt",
+    "unlock": 8,
+    "power": 2,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Bắn bốn cánh bướm độc",
+    "fx": {
+     "hit": "nature/acid-splash",
+     "scale": 0.6
+    },
+    "hits": 4,
+    "status": "poison"
+   },
+   {
+    "id": "dd6",
+    "name": "Hấp Huyết Điệp",
+    "kind": "strike",
+    "unlock": 12,
+    "power": 2.4,
+    "cd": 10,
+    "radius": 2.4,
+    "desc": "Bầy bướm hút máu mục tiêu",
+    "fx": {
+     "area": "shadow/life-steal",
+     "hit": "nature/acid-splash"
+    },
+    "status": "poison"
+   },
+   {
+    "id": "dd3",
+    "name": "Thôi Miên Vũ",
+    "kind": "vortex",
+    "unlock": 16,
+    "power": 1.4,
+    "cd": 12,
+    "radius": 4,
+    "desc": "Vũ điệu thôi miên khiến kẻ địch ngủ say",
+    "fx": {
+     "area": "arcane/rune-circle",
+     "status": "status/sleep"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "dd7",
+    "name": "Mộng Yểm",
+    "kind": "nova",
+    "unlock": 20,
+    "power": 2.2,
+    "cd": 13,
+    "radius": 5,
+    "desc": "Ác mộng bao phủ, kẻ địch rơi vào mê man",
+    "fx": {
+     "area": "shadow/hex-sigil",
+     "hit": "shadow/curse",
+     "scale": 1.1
+    },
+    "status": "stun"
+   },
+   {
+    "id": "dd4",
+    "name": "Vạn Điệp Độc Vụ",
+    "kind": "rain",
+    "unlock": 25,
+    "power": 3,
+    "cd": 16,
+    "radius": 5.5,
+    "desc": "Tuyệt kỹ: bầy bướm độc phủ kín bầu trời",
+    "fx": {
+     "cast": "nature/spore-burst",
+     "area": "nature/poison-cloud",
+     "hit": "nature/acid-splash",
+     "scale": 1.4
+    },
+    "hits": 8,
+    "status": "poison"
+   },
+   {
+    "id": "dd8",
+    "name": "Hồ Điệp Mộng Cảnh",
+    "kind": "vortex",
+    "unlock": 30,
+    "power": 3.8,
+    "cd": 18,
+    "radius": 6,
+    "desc": "Chân thân: mộng cảnh nghìn bướm hút cạn sinh lực",
+    "fx": {
+     "cast": "arcane/spell-charge",
+     "area": "shadow/soul-drain",
+     "hit": "explosions/firework-burst",
+     "scale": 1.5,
+     "tint": "#ffb0f0"
+    },
+    "status": "poison"
+   }
+  ],
+  "ngacthu": [
+   {
+    "id": "nt1",
+    "name": "Sen Thạch Giáp",
+    "kind": "shield",
+    "unlock": 1,
+    "power": 0.6,
+    "cd": 11,
+    "radius": 4,
+    "desc": "Giáp đá sen bảo vệ đồng đội",
+    "fx": {
+     "self": "nature/healing-bloom",
+     "status": "holy/divine-shield"
+    }
+   },
+   {
+    "id": "nt5",
+    "name": "Ngạc Vĩ Tảo",
+    "kind": "nova",
+    "unlock": 4,
+    "power": 1.6,
+    "cd": 7,
+    "radius": 3.2,
+    "desc": "Đuôi cá sấu quất tròn",
+    "fx": {
+     "hit": "melee/whip-crack",
+     "area": "water/splash"
+    },
+    "status": "slow"
+   },
+   {
+    "id": "nt2",
+    "name": "Tử Vong Cuộn",
+    "kind": "strike",
+    "unlock": 8,
+    "power": 2.6,
+    "cd": 8,
+    "radius": 2.2,
+    "desc": "Đớp chặt rồi lăn tròn xé mục tiêu",
+    "fx": {
+     "hit": "melee/heavy-cleave",
+     "area": "water/splash"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "nt6",
+    "name": "Thủy Triều Kích",
+    "kind": "beam",
+    "unlock": 12,
+    "power": 2.4,
+    "cd": 10,
+    "radius": 1.6,
+    "desc": "Phun cột nước mạnh xuyên đội hình",
+    "fx": {
+     "cast": "water/water-jet",
+     "hit": "water/wave-crash"
+    },
+    "hits": 2
+   },
+   {
+    "id": "nt3",
+    "name": "Đầm Lầy Triều",
+    "kind": "nova",
+    "unlock": 16,
+    "power": 1.9,
+    "cd": 11,
+    "radius": 5,
+    "desc": "Nước đầm dâng cao quét quanh thân, làm chậm",
+    "fx": {
+     "area": "water/wave-crash",
+     "hit": "water/splash",
+     "scale": 1.2
+    },
+    "status": "slow"
+   },
+   {
+    "id": "nt7",
+    "name": "Thạch Giáp Phản Kích",
+    "kind": "strike",
+    "unlock": 20,
+    "power": 2.8,
+    "cd": 11,
+    "radius": 2.8,
+    "desc": "Giáp đá bùng nổ, mảnh đá văng khắp nơi",
+    "fx": {
+     "area": "nature/boulder",
+     "hit": "impacts/heavy-landing",
+     "scale": 1.1
+    },
+    "status": "stun"
+   },
+   {
+    "id": "nt4",
+    "name": "Liên Hoa Bất Hoại",
+    "kind": "shield",
+    "unlock": 25,
+    "power": 1,
+    "cd": 20,
+    "radius": 7,
+    "desc": "Tuyệt kỹ: hoa sen thần nở, cả đội nhận khiên lớn và hồi máu",
+    "fx": {
+     "cast": "nature/healing-bloom",
+     "area": "holy/heal-aoe",
+     "status": "holy/divine-shield",
+     "scale": 1.3
+    }
+   },
+   {
+    "id": "nt8",
+    "name": "Hắc Thủy Đầm Long",
+    "kind": "vortex",
+    "unlock": 30,
+    "power": 3.8,
+    "cd": 19,
+    "radius": 6,
+    "desc": "Chân thân: xoáy nước đen kéo mọi kẻ địch xuống đáy đầm",
+    "fx": {
+     "cast": "water/geyser",
+     "area": "water/whirlpool",
+     "hit": "water/wave-crash",
+     "scale": 1.6,
+     "tint": "#9fe8d0"
+    },
+    "status": "slow"
+   }
+  ],
+  "hoakylan": [
+   {
+    "id": "hk1",
+    "name": "Kỳ Lân Liệt Diễm",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 2.6,
+    "cd": 8,
+    "radius": 5,
+    "desc": "Bùng nổ lửa thiêng quanh thân",
+    "fx": {
+     "area": "fire/fire-ring",
+     "hit": "status/burning",
+     "scale": 1.1
+    },
+    "status": "burn"
+   },
+   {
+    "id": "hk5",
+    "name": "Liệt Diễm Hộ Thể",
+    "kind": "buff",
+    "unlock": 4,
+    "power": 0,
+    "cd": 12,
+    "radius": 6,
+    "desc": "Lửa thiêng bao quanh đội, tăng 25% công",
+    "fx": {
+     "cast": "fire/spirit-flame",
+     "status": "status/burning"
+    }
+   },
+   {
+    "id": "hk2",
+    "name": "Thánh Diễm Xung",
+    "kind": "dash",
+    "unlock": 8,
+    "power": 2.4,
+    "cd": 7,
+    "radius": 2.6,
+    "desc": "Lao tới bằng móng lửa, để lại vệt dung nham",
+    "fx": {
+     "self": "fire/fire-tornado",
+     "hit": "fire/flame-pillar",
+     "scale": 0.6
+    },
+    "status": "burn"
+   },
+   {
+    "id": "hk6",
+    "name": "Hỏa Long Quyển",
+    "kind": "vortex",
+    "unlock": 12,
+    "power": 2.6,
+    "cd": 11,
+    "radius": 4,
+    "desc": "Lốc xoáy lửa cuốn kẻ địch vào tâm",
+    "fx": {
+     "area": "fire/fire-tornado",
+     "hit": "explosions/small-explosion"
+    },
+    "status": "burn"
+   },
+   {
+    "id": "hk3",
+    "name": "Long Diễm Phún",
+    "kind": "beam",
+    "unlock": 16,
+    "power": 2.8,
+    "cd": 9,
+    "radius": 1.8,
+    "desc": "Phun lửa thiêng thành một luồng dài",
+    "fx": {
+     "cast": "fire/fire-breath",
+     "hit": "status/burning"
+    },
+    "status": "burn"
+   },
+   {
+    "id": "hk7",
+    "name": "Kỳ Lân Đạp Diễm",
+    "kind": "quake",
+    "unlock": 20,
+    "power": 2.8,
+    "cd": 11,
+    "radius": 7,
+    "desc": "Giẫm móng, dung nham nứt toác phía trước",
+    "fx": {
+     "cast": "impacts/heavy-landing",
+     "area": "fire/fire-ring",
+     "hit": "fire/flame-pillar",
+     "scale": 1
+    },
+    "status": "burn"
+   },
+   {
+    "id": "hk4",
+    "name": "Thiên Hỏa Kỳ Lân Giáng",
+    "kind": "strike",
+    "unlock": 25,
+    "power": 4,
+    "cd": 18,
+    "radius": 6,
+    "desc": "Tuyệt kỹ: triệu hồi thiên thạch thánh hỏa nện xuống",
+    "fx": {
+     "cast": "arcane/magic-circle-cast",
+     "area": "fire/meteor",
+     "hit": "fire/flame-pillar",
+     "scale": 1.5
+    },
+    "status": "burn"
+   },
+   {
+    "id": "hk8",
+    "name": "Thánh Hỏa Phần Thiên",
+    "kind": "rain",
+    "unlock": 30,
+    "power": 4.2,
+    "cd": 19,
+    "radius": 6.5,
+    "desc": "Chân thân: mưa thiên thạch thánh hỏa thiêu rụi trời đất",
+    "fx": {
+     "cast": "arcane/magic-circle-cast",
+     "area": "fire/meteor",
+     "hit": "explosions/big-explosion",
+     "scale": 1.3
+    },
+    "hits": 10,
+    "status": "burn"
+   }
+  ],
+  "nhamquy": [
+   {
+    "id": "nq1",
+    "name": "Địa Chấn",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 1.9,
+    "cd": 9,
+    "radius": 5.5,
+    "desc": "Dậm đất gây chấn động",
+    "fx": {
+     "area": "impacts/ground-slam",
+     "hit": "nature/earth-spike",
+     "scale": 1.1
+    },
+    "status": "stun"
+   },
+   {
+    "id": "nq5",
+    "name": "Nham Giáp Thuẫn",
+    "kind": "shield",
+    "unlock": 4,
+    "power": 0.45,
+    "cd": 10,
+    "radius": 4.5,
+    "desc": "Mai đá dung nham che chắn đồng đội",
+    "fx": {
+     "self": "impacts/shield-block",
+     "status": "holy/divine-shield",
+     "tint": "#ffc890"
+    }
+   },
+   {
+    "id": "nq2",
+    "name": "Nham Thạch Pháo",
+    "kind": "bolt",
+    "unlock": 8,
+    "power": 2.6,
+    "cd": 8,
+    "radius": 1.6,
+    "desc": "Phun một tảng đá nóng chảy",
+    "fx": {
+     "cast": "nature/boulder",
+     "hit": "explosions/dirt-explosion",
+     "scale": 0.7
+    }
+   },
+   {
+    "id": "nq6",
+    "name": "Thạch Phá Thiên",
+    "kind": "strike",
+    "unlock": 12,
+    "power": 2.6,
+    "cd": 10,
+    "radius": 2.6,
+    "desc": "Đá tảng từ trời rơi xuống",
+    "fx": {
+     "area": "nature/boulder",
+     "hit": "explosions/dirt-explosion",
+     "scale": 1.1
+    },
+    "status": "stun"
+   },
+   {
+    "id": "nq3",
+    "name": "Huyền Vũ Thành",
+    "kind": "shield",
+    "unlock": 16,
+    "power": 0.8,
+    "cd": 14,
+    "radius": 5,
+    "desc": "Mai rùa hóa thành trì che chở cả đội",
+    "fx": {
+     "self": "impacts/shield-block",
+     "status": "holy/divine-shield"
+    }
+   },
+   {
+    "id": "nq7",
+    "name": "Dung Nham Phún",
+    "kind": "beam",
+    "unlock": 20,
+    "power": 2.8,
+    "cd": 11,
+    "radius": 1.6,
+    "desc": "Miệng núi lửa trên mai phun dòng nham thạch",
+    "fx": {
+     "cast": "fire/flamethrower",
+     "hit": "explosions/small-explosion"
+    },
+    "hits": 3,
+    "status": "burn"
+   },
+   {
+    "id": "nq4",
+    "name": "Hỏa Sơn Bạo Phát",
+    "kind": "quake",
+    "unlock": 25,
+    "power": 3.6,
+    "cd": 18,
+    "radius": 7,
+    "desc": "Tuyệt kỹ: núi lửa trên mai phun trào, xé nát mặt đất",
+    "fx": {
+     "cast": "fire/flame-pillar",
+     "area": "nature/quake",
+     "hit": "fire/flame-pillar",
+     "scale": 1.3
+    },
+    "status": "burn"
+   },
+   {
+    "id": "nq8",
+    "name": "Huyền Vũ Trấn Sơn",
+    "kind": "quake",
+    "unlock": 30,
+    "power": 4.2,
+    "cd": 19,
+    "radius": 9,
+    "desc": "Chân thân: hóa Huyền Vũ, núi lửa phun trào xé toạc mặt đất",
+    "fx": {
+     "cast": "impacts/heavy-landing",
+     "area": "nature/quake",
+     "hit": "fire/flame-pillar",
+     "scale": 1.5
+    },
+    "status": "stun"
+   }
+  ],
+  "viemlang": [
+   {
+    "id": "vl1",
+    "name": "Liệt Hỏa Trảo",
+    "kind": "dash",
+    "unlock": 1,
+    "power": 2.2,
+    "cd": 5,
+    "radius": 2.4,
+    "desc": "Lao tới cào xé bằng vuốt lửa",
+    "fx": {
+     "self": "status/rage",
+     "hit": "melee/claw-swipe",
+     "tint": "#ff7a2e"
+    },
+    "status": "burn"
+   },
+   {
+    "id": "vl5",
+    "name": "Hỏa Nha Phệ",
+    "kind": "strike",
+    "unlock": 4,
+    "power": 2,
+    "cd": 6,
+    "radius": 2,
+    "desc": "Cắn xé bằng nanh lửa",
+    "fx": {
+     "hit": "melee/claw-swipe",
+     "area": "fire/spirit-flame",
+     "scale": 0.9
+    },
+    "status": "burn"
+   },
+   {
+    "id": "vl2",
+    "name": "Lang Hống",
+    "kind": "buff",
+    "unlock": 8,
+    "power": 0.35,
+    "cd": 12,
+    "radius": 6,
+    "desc": "Tru vang, cả đội tăng công",
+    "fx": {
+     "self": "status/rage",
+     "area": "fire/fire-ring"
+    }
+   },
+   {
+    "id": "vl6",
+    "name": "Lang Ảnh Tập Kích",
+    "kind": "dash",
+    "unlock": 12,
+    "power": 2.4,
+    "cd": 8,
+    "radius": 2.6,
+    "desc": "Hóa bóng sói lao vút qua kẻ địch",
+    "fx": {
+     "self": "arcane/blink-out",
+     "hit": "melee/double-slash",
+     "tint": "#ffb070"
+    }
+   },
+   {
+    "id": "vl3",
+    "name": "Hỏa Lang Liên Kích",
+    "kind": "strike",
+    "unlock": 16,
+    "power": 3,
+    "cd": 9,
+    "radius": 2,
+    "desc": "Năm nhát cắn lửa liên hoàn",
+    "fx": {
+     "hit": "melee/double-slash",
+     "area": "status/burning",
+     "tint": "#ff7a2e"
+    },
+    "hits": 5,
+    "status": "burn"
+   },
+   {
+    "id": "vl7",
+    "name": "Liệt Hỏa Hoàn",
+    "kind": "nova",
+    "unlock": 20,
+    "power": 2.6,
+    "cd": 10,
+    "radius": 4.5,
+    "desc": "Vòng lửa bùng ra quanh thân",
+    "fx": {
+     "area": "fire/fire-ring",
+     "hit": "status/burning",
+     "scale": 1.2
+    },
+    "status": "burn"
+   },
+   {
+    "id": "vl4",
+    "name": "Thiên Lang Phần Thế",
+    "kind": "nova",
+    "unlock": 25,
+    "power": 3.6,
+    "cd": 16,
+    "radius": 6,
+    "desc": "Tuyệt kỹ: hóa thân lốc lửa, thiêu rụi mọi thứ xung quanh",
+    "fx": {
+     "cast": "fire/fire-tornado",
+     "area": "fire/fire-ring",
+     "hit": "fire/flame-pillar",
+     "scale": 1.4
+    },
+    "status": "burn"
+   },
+   {
+    "id": "vl8",
+    "name": "Thiên Lang Khiếu Nguyệt",
+    "kind": "quake",
+    "unlock": 30,
+    "power": 4.2,
+    "cd": 18,
+    "radius": 9,
+    "desc": "Chân thân: tru dưới trăng máu, sóng lửa xé đất tiến về phía trước",
+    "fx": {
+     "cast": "shadow/eclipse",
+     "area": "fire/fire-breath",
+     "hit": "explosions/big-explosion",
+     "scale": 1.3
+    },
+    "status": "burn"
+   }
+  ],
+  "hoatuoc": [
+   {
+    "id": "ht1",
+    "name": "Phượng Hỏa Vũ",
+    "kind": "rain",
+    "unlock": 1,
+    "power": 1.9,
+    "cd": 7,
+    "radius": 4,
+    "desc": "Mưa lông vũ lửa",
+    "fx": {
+     "area": "fire/fire-ring",
+     "hit": "explosions/small-explosion",
+     "scale": 0.5
+    },
+    "hits": 8,
+    "status": "burn"
+   },
+   {
+    "id": "ht5",
+    "name": "Phượng Linh Chúc Phúc",
+    "kind": "buff",
+    "unlock": 4,
+    "power": 0,
+    "cd": 12,
+    "radius": 6,
+    "desc": "Lông vũ lửa ban phúc, cả đội tăng 25% công",
+    "fx": {
+     "cast": "holy/feather-burst",
+     "status": "holy/blessing"
+    }
+   },
+   {
+    "id": "ht2",
+    "name": "Hỏa Cầu",
+    "kind": "bolt",
+    "unlock": 8,
+    "power": 2.6,
+    "cd": 6,
+    "radius": 1.4,
+    "desc": "Bắn một quả cầu lửa lớn",
+    "fx": {
+     "cast": "fire/fireball",
+     "hit": "explosions/small-explosion",
+     "scale": 0.7
+    },
+    "status": "burn"
+   },
+   {
+    "id": "ht6",
+    "name": "Hỏa Vũ Liên Xạ",
+    "kind": "bolt",
+    "unlock": 12,
+    "power": 2.6,
+    "cd": 7,
+    "radius": 1.2,
+    "desc": "Bắn năm cầu lửa liên tiếp",
+    "fx": {
+     "cast": "fire/fireball",
+     "hit": "explosions/small-explosion",
+     "scale": 0.6
+    },
+    "hits": 5,
+    "status": "burn"
+   },
+   {
+    "id": "ht3",
+    "name": "Liệt Diễm Trụ",
+    "kind": "strike",
+    "unlock": 16,
+    "power": 3,
+    "cd": 10,
+    "radius": 2.6,
+    "desc": "Cột lửa phun lên dưới chân mục tiêu",
+    "fx": {
+     "area": "fire/flame-pillar",
+     "hit": "status/burning"
+    },
+    "status": "burn"
+   },
+   {
+    "id": "ht7",
+    "name": "Phượng Viêm Tuyền",
+    "kind": "vortex",
+    "unlock": 20,
+    "power": 2.6,
+    "cd": 12,
+    "radius": 4,
+    "desc": "Xoáy lửa phượng hoàng giam kẻ địch",
+    "fx": {
+     "area": "fire/fire-tornado",
+     "hit": "fire/fire-ring"
+    },
+    "status": "burn"
+   },
+   {
+    "id": "ht4",
+    "name": "Phượng Hoàng Niết Bàn",
+    "kind": "heal",
+    "unlock": 25,
+    "power": 0.6,
+    "cd": 22,
+    "radius": 8,
+    "desc": "Tuyệt kỹ: lửa niết bàn hồi sinh, hồi máu cả đội và đốt kẻ địch",
+    "fx": {
+     "cast": "holy/feather-burst",
+     "area": "fire/fire-ring",
+     "status": "holy/heal",
+     "scale": 1.4
+    },
+    "status": "burn"
+   },
+   {
+    "id": "ht8",
+    "name": "Chu Tước Thiên Hỏa",
+    "kind": "nova",
+    "unlock": 30,
+    "power": 4,
+    "cd": 19,
+    "radius": 7,
+    "desc": "Chân thân: hóa Chu Tước, thiên hỏa bùng sáng như mặt trời",
+    "fx": {
+     "cast": "holy/feather-burst",
+     "area": "holy/sunburst",
+     "hit": "explosions/big-explosion",
+     "scale": 1.5,
+     "tint": "#ffc070"
+    },
+    "status": "burn"
+   }
+  ],
+  "tinhthach": [
+   {
+    "id": "tt1",
+    "name": "Tinh Thể Lăn",
+    "kind": "dash",
+    "unlock": 1,
+    "power": 2,
+    "cd": 6,
+    "radius": 2.6,
+    "desc": "Cuộn tròn lăn xuyên đội hình địch",
+    "fx": {
+     "self": "pickups/crystal-shard",
+     "hit": "impacts/crit-hit"
+    }
+   },
+   {
+    "id": "tt5",
+    "name": "Tinh Phiến Phi",
+    "kind": "bolt",
+    "unlock": 4,
+    "power": 2,
+    "cd": 6,
+    "radius": 1.2,
+    "desc": "Bắn bốn mảnh tinh thể sắc lẹm",
+    "fx": {
+     "hit": "pickups/crystal-shard",
+     "scale": 0.7
+    },
+    "hits": 4
+   },
+   {
+    "id": "tt2",
+    "name": "Thạch Anh Phản Giáp",
+    "kind": "shield",
+    "unlock": 8,
+    "power": 0.5,
+    "cd": 11,
+    "radius": 3,
+    "desc": "Giáp tinh thể bao quanh bản thân và đồng đội",
+    "fx": {
+     "self": "pickups/crystal-shard",
+     "status": "holy/divine-shield",
+     "tint": "#d7b8ff"
+    }
+   },
+   {
+    "id": "tt6",
+    "name": "Thạch Anh Kết Giới",
+    "kind": "buff",
+    "unlock": 12,
+    "power": 0,
+    "cd": 13,
+    "radius": 6,
+    "desc": "Kết giới thạch anh, đội tăng 25% công",
+    "fx": {
+     "cast": "arcane/rune-circle",
+     "status": "holy/halo"
+    }
+   },
+   {
+    "id": "tt3",
+    "name": "Tinh Thứ Địa Đột",
+    "kind": "quake",
+    "unlock": 16,
+    "power": 2.6,
+    "cd": 10,
+    "radius": 6,
+    "desc": "Gai tinh thể đâm lên thành hàng",
+    "fx": {
+     "area": "nature/earth-spike",
+     "hit": "impacts/crit-hit",
+     "tint": "#d7b8ff"
+    },
+    "status": "stun"
+   },
+   {
+    "id": "tt7",
+    "name": "Tinh Thể Phong Bạo",
+    "kind": "rain",
+    "unlock": 20,
+    "power": 2.6,
+    "cd": 11,
+    "radius": 4.5,
+    "desc": "Mưa tinh thể nhọn trút xuống",
+    "fx": {
+     "area": "arcane/rune-circle",
+     "hit": "ice/icicle-fall",
+     "scale": 1,
+     "tint": "#e0c0ff"
+    },
+    "hits": 8
+   },
+   {
+    "id": "tt4",
+    "name": "Tử Tinh Băng Diệt",
+    "kind": "nova",
+    "unlock": 25,
+    "power": 3.4,
+    "cd": 16,
+    "radius": 5.5,
+    "desc": "Tuyệt kỹ: vảy thạch anh nổ tung thành mưa mảnh pha lê",
+    "fx": {
+     "cast": "explosions/implosion",
+     "area": "arcane/mana-burst",
+     "hit": "impacts/crit-hit",
+     "scale": 1.5,
+     "tint": "#e2c8ff"
+    }
+   },
+   {
+    "id": "tt8",
+    "name": "Vạn Tinh Quy Nhất",
+    "kind": "vortex",
+    "unlock": 30,
+    "power": 4,
+    "cd": 19,
+    "radius": 6,
+    "desc": "Chân thân: hố đen tinh thể nuốt chửng rồi nổ tung",
+    "fx": {
+     "cast": "arcane/spell-charge",
+     "area": "shadow/black-hole",
+     "hit": "explosions/firework-burst",
+     "scale": 1.5,
+     "tint": "#e0b8ff"
+    },
+    "status": "stun"
+   }
+  ],
+  "boss_truc": [
+   {
+    "id": "b1a",
+    "name": "Vạn Trúc Xuyên Tâm",
+    "kind": "rain",
+    "unlock": 1,
+    "power": 2.2,
+    "cd": 5,
+    "radius": 5,
+    "desc": "Măng trúc đâm từ trời",
+    "fx": {
+     "area": "nature/thorns",
+     "hit": "nature/earth-spike",
+     "scale": 1.3
+    },
+    "hits": 9
+   },
+   {
+    "id": "b1b",
+    "name": "Long Vương Hống",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 2,
+    "cd": 9,
+    "radius": 7,
+    "desc": "Sóng xung kích quanh thân",
+    "fx": {
+     "area": "nature/leaf-storm",
+     "hit": "impacts/ground-slam",
+     "scale": 2
+    },
+    "status": "slow"
+   },
+   {
+    "id": "b1c",
+    "name": "Trúc Lao",
+    "kind": "vortex",
+    "unlock": 1,
+    "power": 1.6,
+    "cd": 12,
+    "radius": 4.5,
+    "desc": "Lồng trúc hút và giam kẻ địch",
+    "fx": {
+     "area": "nature/root-snare",
+     "scale": 2
+    },
+    "status": "stun"
+   },
+   {
+    "id": "b1d",
+    "name": "Long Trảo Tảo",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 2,
+    "cd": 7,
+    "radius": 4,
+    "desc": "Long trảo quét quanh thân",
+    "fx": {
+     "hit": "melee/scythe-reap",
+     "area": "nature/thorns",
+     "scale": 1.8
+    },
+    "status": "slow"
+   },
+   {
+    "id": "b1e",
+    "name": "Thanh Long Thổ Tức",
+    "kind": "beam",
+    "unlock": 1,
+    "power": 2.6,
+    "cd": 9,
+    "radius": 2,
+    "desc": "Phun luồng linh khí ngọc trúc",
+    "fx": {
+     "cast": "arcane/arcane-beam",
+     "hit": "nature/earth-spike",
+     "tint": "#8affa8",
+     "scale": 1.4
+    },
+    "hits": 3
+   }
+  ],
+  "boss_dam": [
+   {
+    "id": "b2a",
+    "name": "Độc Vụ Thiên La",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 2.2,
+    "cd": 5,
+    "radius": 6,
+    "desc": "Độc vụ phủ quanh thân",
+    "fx": {
+     "area": "nature/poison-cloud",
+     "hit": "nature/acid-splash",
+     "scale": 2
+    },
+    "status": "poison"
+   },
+   {
+    "id": "b2b",
+    "name": "Tam Đầu Phún Độc",
+    "kind": "beam",
+    "unlock": 1,
+    "power": 2.4,
+    "cd": 7,
+    "radius": 2,
+    "desc": "Ba đầu cùng phun độc",
+    "fx": {
+     "hit": "nature/acid-splash",
+     "scale": 1.4
+    },
+    "status": "poison",
+    "hits": 3
+   },
+   {
+    "id": "b2c",
+    "name": "Độc Chiểu Lan",
+    "kind": "rain",
+    "unlock": 1,
+    "power": 2,
+    "cd": 10,
+    "radius": 5,
+    "desc": "Vũng độc lan khắp nơi",
+    "fx": {
+     "area": "nature/toxic-puddle",
+     "hit": "nature/acid-splash",
+     "scale": 1.6
+    },
+    "status": "poison",
+    "hits": 6
+   },
+   {
+    "id": "b2d",
+    "name": "Xà Vĩ Trói",
+    "kind": "vortex",
+    "unlock": 1,
+    "power": 2,
+    "cd": 9,
+    "radius": 4.5,
+    "desc": "Thân rắn cuộn hút kẻ địch vào",
+    "fx": {
+     "area": "shadow/shadow-tendrils",
+     "hit": "shadow/curse",
+     "scale": 1.6
+    },
+    "status": "stun"
+   },
+   {
+    "id": "b2e",
+    "name": "Độc Nha Phệ",
+    "kind": "strike",
+    "unlock": 1,
+    "power": 2.6,
+    "cd": 7,
+    "radius": 2.6,
+    "desc": "Ba đầu cùng cắn xuống",
+    "fx": {
+     "area": "shadow/life-steal",
+     "hit": "nature/acid-splash",
+     "scale": 1.4
+    },
+    "status": "poison",
+    "hits": 3
+   }
+  ],
+  "boss_lua": [
+   {
+    "id": "b3a",
+    "name": "Thiên Hỏa Lạc",
+    "kind": "rain",
+    "unlock": 1,
+    "power": 2.4,
+    "cd": 4.5,
+    "radius": 5.5,
+    "desc": "Thiên thạch lửa rơi xuống",
+    "fx": {
+     "area": "fire/meteor",
+     "hit": "explosions/small-explosion",
+     "scale": 1.1
+    },
+    "hits": 5,
+    "status": "burn"
+   },
+   {
+    "id": "b3b",
+    "name": "Phượng Viêm Hoàn",
+    "kind": "nova",
+    "unlock": 1,
+    "power": 2.2,
+    "cd": 8,
+    "radius": 7,
+    "desc": "Vòng lửa phượng hoàng",
+    "fx": {
+     "area": "fire/fire-ring",
+     "scale": 2.2
+    },
+    "status": "burn"
+   },
+   {
+    "id": "b3c",
+    "name": "Niết Bàn Diễm Trụ",
+    "kind": "strike",
+    "unlock": 1,
+    "power": 2.8,
+    "cd": 9,
+    "radius": 3,
+    "desc": "Cột lửa niết bàn",
+    "fx": {
+     "area": "fire/flame-pillar",
+     "hit": "explosions/big-explosion",
+     "scale": 1.4
+    },
+    "status": "burn"
+   },
+   {
+    "id": "b3d",
+    "name": "Viêm Dực Tảo",
+    "kind": "quake",
+    "unlock": 1,
+    "power": 2.4,
+    "cd": 8,
+    "radius": 9,
+    "desc": "Đôi cánh lửa quét đất thành rãnh nham",
+    "fx": {
+     "area": "fire/fire-breath",
+     "hit": "fire/flame-pillar",
+     "scale": 1.4
+    },
+    "status": "burn"
+   },
+   {
+    "id": "b3e",
+    "name": "Hỏa Phượng Triệu Hồi",
+    "kind": "bolt",
+    "unlock": 1,
+    "power": 2.6,
+    "cd": 7,
+    "radius": 1.4,
+    "desc": "Sáu phượng hỏa nhỏ lao tới",
+    "fx": {
+     "cast": "fire/fireball",
+     "hit": "explosions/small-explosion",
+     "scale": 0.9
+    },
+    "hits": 6,
+    "status": "burn"
+   }
+  ]
+ },
+ "heroSkills": [
+  {
+   "id": "hs1",
+   "name": "Phù Kiếm Quyết",
+   "kind": "bolt",
+   "unlock": 1,
+   "power": 1.8,
+   "cd": 3.5,
+   "radius": 1.2,
+   "desc": "Ba lá phù hóa kiếm bay theo mục tiêu",
+   "fx": {
+    "cast": "arcane/spell-charge",
+    "hit": "melee/sword-slash",
+    "scale": 0.7,
+    "tint": "#fff0b0"
+   },
+   "hits": 3
+  },
+  {
+   "id": "hs2",
+   "name": "Thần Hành Bộ",
+   "kind": "dash",
+   "unlock": 2,
+   "power": 1.6,
+   "cd": 6,
+   "radius": 2.2,
+   "desc": "Thân pháp lướt gió, chém xuyên kẻ địch",
+   "fx": {
+    "self": "arcane/blink-out",
+    "hit": "melee/double-slash",
+    "tint": "#fff0c8"
+   }
+  },
+  {
+   "id": "hs3",
+   "name": "Kim Cang Phù",
+   "kind": "shield",
+   "unlock": 4,
+   "power": 0.35,
+   "cd": 12,
+   "radius": 6,
+   "desc": "Phù chú kim cang bảo hộ bản thân và linh thú",
+   "fx": {
+    "self": "holy/halo",
+    "status": "holy/divine-shield"
+   }
+  },
+  {
+   "id": "hs4",
+   "name": "Ngũ Lôi Chính Pháp",
+   "kind": "chain",
+   "unlock": 6,
+   "power": 1.8,
+   "cd": 8,
+   "radius": 6,
+   "desc": "Ngũ lôi phù dẫn sét lan qua năm mục tiêu",
+   "fx": {
+    "cast": "lightning/charge-up",
+    "hit": "lightning/zap-hit",
+    "tint": "#fff2a0"
+   },
+   "status": "stun"
+  },
+  {
+   "id": "hs5",
+   "name": "Hồi Xuân Chú",
+   "kind": "heal",
+   "unlock": 9,
+   "power": 0.3,
+   "cd": 14,
+   "radius": 7,
+   "desc": "Tụng chú hồi xuân, hồi máu cả đội và giải độc",
+   "fx": {
+    "area": "holy/heal-aoe",
+    "status": "holy/heal"
+   }
+  },
+  {
+   "id": "hs6",
+   "name": "Bát Quái Khốn Trận",
+   "kind": "vortex",
+   "unlock": 12,
+   "power": 1.8,
+   "cd": 13,
+   "radius": 4,
+   "desc": "Bày Bát Quái trận giam kẻ địch rồi kích nổ",
+   "fx": {
+    "area": "arcane/magic-circle-cast",
+    "hit": "arcane/mana-burst",
+    "tint": "#ffe8a0"
+   },
+   "status": "stun"
+  },
+  {
+   "id": "hs7",
+   "name": "Thiên Lôi Dẫn",
+   "kind": "strike",
+   "unlock": 16,
+   "power": 3,
+   "cd": 12,
+   "radius": 3,
+   "desc": "Dẫn thiên lôi giáng thẳng xuống mục tiêu",
+   "fx": {
+    "area": "lightning/lightning-strike",
+    "hit": "lightning/thunderclap",
+    "scale": 1.2
+   },
+   "status": "stun"
+  },
+  {
+   "id": "hs8",
+   "name": "Vạn Kiếm Quy Tông",
+   "kind": "rain",
+   "unlock": 20,
+   "power": 3.6,
+   "cd": 22,
+   "radius": 6,
+   "desc": "Tuyệt học: vạn thanh phi kiếm từ trời trút xuống",
+   "fx": {
+    "cast": "arcane/magic-circle-cast",
+    "area": "holy/holy-pillar",
+    "hit": "melee/sword-slash",
+    "scale": 1.3,
+    "tint": "#fff4c0"
+   },
+   "hits": 16
+  }
+ ],
+ "unlocks": [
+  1,
+  4,
+  8,
+  12,
+  16,
+  20,
+  25,
+  30
+ ],
+ "items": [
+  {
+   "id": "phu",
+   "name": "Bùa Thu Phục",
+   "cat": "phu",
+   "rarity": 1,
+   "price": 12,
+   "desc": "Bùa cơ bản, tỉ lệ bắt ×1",
+   "fx": {
+    "t": "catch",
+    "m": 1
+   },
+   "icon": "scroll"
+  },
+  {
+   "id": "phuCao",
+   "name": "Cao Cấp Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 90,
+   "desc": "Tỉ lệ bắt ×1.8",
+   "fx": {
+    "t": "catch",
+    "m": 1.8
+   },
+   "icon": "glowing scroll"
+  },
+  {
+   "id": "phuThan",
+   "name": "Thần Phù",
+   "cat": "phu",
+   "rarity": 4,
+   "price": 320,
+   "desc": "Tỉ lệ bắt ×3.5, tăng tiềm năng",
+   "fx": {
+    "t": "catch",
+    "m": 3.5
+   },
+   "icon": "golden scroll"
+  },
+  {
+   "id": "phuMoc",
+   "name": "Thanh Mộc Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 110,
+   "desc": "Bắt thú hệ Mộc ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Mộc"
+   },
+   "icon": "leaf charm"
+  },
+  {
+   "id": "phuThuy",
+   "name": "Huyền Thủy Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 110,
+   "desc": "Bắt thú hệ Thủy ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Thủy"
+   },
+   "icon": "water"
+  },
+  {
+   "id": "phuHoa",
+   "name": "Xích Hỏa Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 120,
+   "desc": "Bắt thú hệ Hỏa ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Hỏa"
+   },
+   "icon": "flame"
+  },
+  {
+   "id": "phuLoi",
+   "name": "Tử Lôi Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 120,
+   "desc": "Bắt thú hệ Lôi ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Lôi"
+   },
+   "icon": "lightning"
+  },
+  {
+   "id": "phuDoc",
+   "name": "U Độc Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 110,
+   "desc": "Bắt thú hệ Độc ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Độc"
+   },
+   "icon": "poison"
+  },
+  {
+   "id": "phuPhong",
+   "name": "Thanh Phong Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 110,
+   "desc": "Bắt thú hệ Phong ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Phong"
+   },
+   "icon": "feather charm"
+  },
+  {
+   "id": "phuThach",
+   "name": "Kim Thạch Phù",
+   "cat": "phu",
+   "rarity": 2,
+   "price": 120,
+   "desc": "Bắt thú hệ Kim/Thổ ×2.6",
+   "fx": {
+    "t": "catch",
+    "m": 2.6,
+    "el": "Thổ"
+   },
+   "icon": "stone rune"
+  },
+  {
+   "id": "phuQuang",
+   "name": "Quang Minh Phù",
+   "cat": "phu",
+   "rarity": 3,
+   "price": 160,
+   "desc": "Bắt thú hệ Quang ×2.8",
+   "fx": {
+    "t": "catch",
+    "m": 2.8,
+    "el": "Quang"
+   },
+   "icon": "sun"
+  },
+  {
+   "id": "qua",
+   "name": "Linh Quả",
+   "cat": "qua",
+   "rarity": 1,
+   "price": 24,
+   "desc": "Hồi 50% máu cả đội (phím H)",
+   "fx": {
+    "t": "healTeam",
+    "v": 0.5
+   },
+   "icon": "red apple"
+  },
+  {
+   "id": "dao",
+   "name": "Bàn Đào",
+   "cat": "qua",
+   "rarity": 3,
+   "price": 120,
+   "desc": "Hồi 100% máu cả đội",
+   "fx": {
+    "t": "healTeam",
+    "v": 1
+   },
+   "icon": "giant peach"
+  },
+  {
+   "id": "nho",
+   "name": "Tử Ngọc Bồ Đào",
+   "cat": "qua",
+   "rarity": 2,
+   "price": 50,
+   "desc": "Hồi 70% máu Ngự Thú Sư",
+   "fx": {
+    "t": "healHero",
+    "v": 0.7
+   },
+   "icon": "grapes"
+  },
+  {
+   "id": "nam",
+   "name": "Linh Chi",
+   "cat": "qua",
+   "rarity": 2,
+   "price": 80,
+   "desc": "Hồi 30% máu và giải mọi độc",
+   "fx": {
+    "t": "cleanse"
+   },
+   "icon": "red mushroom"
+  },
+  {
+   "id": "mat",
+   "name": "Bách Hoa Mật",
+   "cat": "qua",
+   "rarity": 2,
+   "price": 70,
+   "desc": "Tăng 25% công cả đội 45 giây",
+   "fx": {
+    "t": "buff",
+    "v": 45
+   },
+   "icon": "honey jar"
+  },
+  {
+   "id": "tra",
+   "name": "Vân Vụ Trà",
+   "cat": "qua",
+   "rarity": 1,
+   "price": 40,
+   "desc": "Tăng tốc chạy 40% trong 60 giây",
+   "fx": {
+    "t": "speed",
+    "v": 60
+   },
+   "icon": "tea cup"
+  },
+  {
+   "id": "banh",
+   "name": "Nguyệt Bính",
+   "cat": "qua",
+   "rarity": 1,
+   "price": 30,
+   "desc": "Hồi 35% máu cả đội",
+   "fx": {
+    "t": "healTeam",
+    "v": 0.35
+   },
+   "icon": "mooncake"
+  },
+  {
+   "id": "danHoi",
+   "name": "Hồi Xuân Đan",
+   "cat": "dan",
+   "rarity": 2,
+   "price": 90,
+   "desc": "Hồi 80% máu cả đội",
+   "fx": {
+    "t": "healTeam",
+    "v": 0.8
+   },
+   "icon": "red pill"
+  },
+  {
+   "id": "danSinh",
+   "name": "Hoàn Hồn Đan",
+   "cat": "dan",
+   "rarity": 3,
+   "price": 180,
+   "desc": "Hồi sinh linh thú kiệt sức với 60% máu",
+   "fx": {
+    "t": "revive",
+    "v": 0.6
+   },
+   "icon": "elixir"
+  },
+  {
+   "id": "danHo",
+   "name": "Kim Cang Đan",
+   "cat": "dan",
+   "rarity": 3,
+   "price": 150,
+   "desc": "Khiên 40% máu cho cả đội",
+   "fx": {
+    "t": "shield",
+    "v": 0.4
+   },
+   "icon": "shield"
+  },
+  {
+   "id": "danLuc",
+   "name": "Cuồng Lực Đan",
+   "cat": "dan",
+   "rarity": 2,
+   "price": 110,
+   "desc": "Tăng 25% công cả đội 90 giây",
+   "fx": {
+    "t": "buff",
+    "v": 90
+   },
+   "icon": "red potion"
+  },
+  {
+   "id": "danNgo",
+   "name": "Ngộ Đạo Đan",
+   "cat": "dan",
+   "rarity": 3,
+   "price": 160,
+   "desc": "Hồi chiêu toàn bộ kỹ năng linh thú",
+   "fx": {
+    "t": "cdReset"
+   },
+   "icon": "blue potion"
+  },
+  {
+   "id": "danKinh",
+   "name": "Tụ Linh Đan",
+   "cat": "dan",
+   "rarity": 2,
+   "price": 120,
+   "desc": "Linh thú xuất chiến nhận 300 kinh nghiệm",
+   "fx": {
+    "t": "xp",
+    "v": 300
+   },
+   "icon": "green potion"
+  },
+  {
+   "id": "danKinh2",
+   "name": "Thiên Nguyên Đan",
+   "cat": "dan",
+   "rarity": 4,
+   "price": 520,
+   "desc": "Linh thú xuất chiến nhận 1500 kinh nghiệm",
+   "fx": {
+    "t": "xp",
+    "v": 1500
+   },
+   "icon": "purple potion"
+  },
+  {
+   "id": "danTuy",
+   "name": "Tẩy Tủy Đan",
+   "cat": "dan",
+   "rarity": 4,
+   "price": 600,
+   "desc": "Tăng tiềm năng ngẫu nhiên cho linh thú xuất chiến",
+   "fx": {
+    "t": "iv",
+    "v": 3
+   },
+   "icon": "crystal potion"
+  },
+  {
+   "id": "danTinh",
+   "name": "Hóa Tính Đan",
+   "cat": "dan",
+   "rarity": 3,
+   "price": 280,
+   "desc": "Đổi tính cách linh thú chiến đầu tiên",
+   "fx": {
+    "t": "nature"
+   },
+   "icon": "pink potion"
+  },
+  {
+   "id": "danThien",
+   "name": "Thiên Phú Đan",
+   "cat": "dan",
+   "rarity": 4,
+   "price": 420,
+   "desc": "Đổi thiên phú linh thú chiến đầu tiên",
+   "fx": {
+    "t": "passive"
+   },
+   "icon": "potion"
+  },
+  {
+   "id": "cuonVe",
+   "name": "Hồi Thành Quyển",
+   "cat": "cuon",
+   "rarity": 1,
+   "price": 60,
+   "desc": "Dịch chuyển về Vân Lâm Thành",
+   "fx": {
+    "t": "home"
+   },
+   "icon": "blue scroll"
+  },
+  {
+   "id": "cuonHuong",
+   "name": "Dẫn Thú Hương",
+   "cat": "cuon",
+   "rarity": 2,
+   "price": 140,
+   "desc": "Thu hút linh thú quý hiếm trong 120 giây",
+   "fx": {
+    "t": "lure",
+    "v": 120
+   },
+   "icon": "candle"
+  },
+  {
+   "id": "cuonVien",
+   "name": "Phong Thủy Đồ",
+   "cat": "cuon",
+   "rarity": 3,
+   "price": 200,
+   "desc": "Linh Thú Viên sản xuất ngay 2 giờ tài nguyên",
+   "fx": {
+    "t": "sanct",
+    "v": 2
+   },
+   "icon": "map scroll"
+  },
+  {
+   "id": "tuiVang",
+   "name": "Túi Linh Thạch",
+   "cat": "ruong",
+   "rarity": 1,
+   "price": 0,
+   "desc": "Mở nhận 60–180 vàng",
+   "fx": {
+    "t": "gold",
+    "v": 120
+   },
+   "icon": "coin pouch"
+  },
+  {
+   "id": "ruongGo",
+   "name": "Mộc Bảo Rương",
+   "cat": "ruong",
+   "rarity": 1,
+   "price": 150,
+   "desc": "Rương gỗ: đan dược, bùa, linh quả",
+   "fx": {
+    "t": "chest",
+    "tier": 1
+   },
+   "icon": "wooden chest"
+  },
+  {
+   "id": "ruongDong",
+   "name": "Đồng Bảo Rương",
+   "cat": "ruong",
+   "rarity": 2,
+   "price": 380,
+   "desc": "Rương đồng: vật phẩm Linh–Huyền, có trang bị",
+   "fx": {
+    "t": "chest",
+    "tier": 2
+   },
+   "icon": "locked treasure chest"
+  },
+  {
+   "id": "ruongNgoc",
+   "name": "Ngọc Bảo Rương",
+   "cat": "ruong",
+   "rarity": 4,
+   "price": 900,
+   "desc": "Rương ngọc: vật phẩm Huyền–Địa, trang bị quý",
+   "fx": {
+    "t": "chest",
+    "tier": 3
+   },
+   "icon": "jade chest"
+  },
+  {
+   "id": "ruongThien",
+   "name": "Thiên Cơ Bảo Hạp",
+   "cat": "ruong",
+   "rarity": 5,
+   "price": 0,
+   "desc": "Bảo hạp của trùm: chắc chắn có trang bị Địa/Thiên",
+   "fx": {
+    "t": "chest",
+    "tier": 4
+   },
+   "icon": "golden chest"
+  },
+  {
+   "id": "trungMoc",
+   "name": "Thanh Mộc Noãn",
+   "cat": "trung",
+   "rarity": 2,
+   "price": 300,
+   "desc": "Trứng hệ Mộc",
+   "fx": {
+    "t": "egg",
+    "el": "Mộc",
+    "tier": 2
+   },
+   "icon": "crystal egg"
+  },
+  {
+   "id": "trungThuy",
+   "name": "Bích Thủy Noãn",
+   "cat": "trung",
+   "rarity": 2,
+   "price": 300,
+   "desc": "Trứng hệ Thủy",
+   "fx": {
+    "t": "egg",
+    "el": "Thủy",
+    "tier": 2
+   },
+   "icon": "griffin egg"
+  },
+  {
+   "id": "trungHoa",
+   "name": "Xích Hỏa Noãn",
+   "cat": "trung",
+   "rarity": 3,
+   "price": 380,
+   "desc": "Trứng hệ Hỏa",
+   "fx": {
+    "t": "egg",
+    "el": "Hỏa",
+    "tier": 2
+   },
+   "icon": "glowing dragon egg"
+  },
+  {
+   "id": "trungLoi",
+   "name": "Tử Lôi Noãn",
+   "cat": "trung",
+   "rarity": 3,
+   "price": 380,
+   "desc": "Trứng hệ Lôi",
+   "fx": {
+    "t": "egg",
+    "el": "Lôi",
+    "tier": 2
+   },
+   "icon": "wobbling dragon egg"
+  },
+  {
+   "id": "trungThan",
+   "name": "Thần Thú Noãn",
+   "cat": "trung",
+   "rarity": 5,
+   "price": 1800,
+   "desc": "Trứng thần thú, chắc chắn hiếm",
+   "fx": {
+    "t": "egg",
+    "el": "any",
+    "tier": 3
+   },
+   "icon": "golden egg"
+  },
+  {
+   "id": "vayRong",
+   "name": "Long Lân",
+   "cat": "vat",
+   "rarity": 3,
+   "price": 0,
+   "desc": "Vảy rồng quý — bán 120 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "dragon scale"
+  },
+  {
+   "id": "longVu",
+   "name": "Phượng Vũ",
+   "cat": "vat",
+   "rarity": 3,
+   "price": 0,
+   "desc": "Lông phượng — bán 110 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "red feather"
+  },
+  {
+   "id": "nanhSoi",
+   "name": "Lang Nha",
+   "cat": "vat",
+   "rarity": 1,
+   "price": 0,
+   "desc": "Nanh sói — bán 20 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "fang"
+  },
+  {
+   "id": "tinhThe",
+   "name": "Tử Tinh Thể",
+   "cat": "vat",
+   "rarity": 2,
+   "price": 0,
+   "desc": "Pha lê tím — bán 45 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "purple crystal"
+  },
+  {
+   "id": "docNang",
+   "name": "Độc Nang",
+   "cat": "vat",
+   "rarity": 1,
+   "price": 0,
+   "desc": "Túi độc — bán 18 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "slime"
+  },
+  {
+   "id": "hoaTam",
+   "name": "Hỏa Tâm Thạch",
+   "cat": "vat",
+   "rarity": 3,
+   "price": 0,
+   "desc": "Đá tim lửa — bán 130 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "ruby"
+  },
+  {
+   "id": "ngocTruc",
+   "name": "Ngọc Trúc",
+   "cat": "vat",
+   "rarity": 2,
+   "price": 0,
+   "desc": "Đốt trúc ngọc — bán 40 vàng",
+   "fx": {
+    "t": "none"
+   },
+   "icon": "bamboo"
+  }
+ ],
+ "rarityName": [
+  "",
+  "Phàm",
+  "Linh",
+  "Huyền",
+  "Địa",
+  "Thiên"
+ ],
+ "rarityColor": [
+  "",
+  "#d8d2c0",
+  "#7dffa0",
+  "#6fc8ff",
+  "#c98aff",
+  "#ffcf4a"
+ ],
+ "catName": {
+  "dan": "Đan Dược",
+  "phu": "Bùa Chú",
+  "qua": "Linh Quả",
+  "cuon": "Quyển Trục",
+  "ruong": "Bảo Rương",
+  "trung": "Linh Noãn",
+  "vat": "Tạp Vật"
+ },
+ "natures": [
+  {
+   "name": "Dũng Mãnh",
+   "up": "atk",
+   "down": "def"
+  },
+  {
+   "name": "Kiên Định",
+   "up": "def",
+   "down": "spd"
+  },
+  {
+   "name": "Lanh Lợi",
+   "up": "spd",
+   "down": "hp"
+  },
+  {
+   "name": "Hiền Hòa",
+   "up": "hp",
+   "down": "atk"
+  },
+  {
+   "name": "Tinh Ranh",
+   "up": "crit",
+   "down": "def"
+  },
+  {
+   "name": "Hung Bạo",
+   "up": "atk",
+   "down": "hp"
+  },
+  {
+   "name": "Trầm Tĩnh",
+   "up": "def",
+   "down": "crit"
+  },
+  {
+   "name": "Phiêu Dật",
+   "up": "spd",
+   "down": "atk"
+  },
+  {
+   "name": "Bền Bỉ",
+   "up": "hp",
+   "down": "spd"
+  }
+ ],
+ "passives": [
+  {
+   "id": "hut",
+   "name": "Hút Huyết",
+   "desc": "Hồi 8% sát thương gây ra"
+  },
+  {
+   "id": "giap",
+   "name": "Thiết Bì",
+   "desc": "Giảm 10% sát thương nhận"
+  },
+  {
+   "id": "cuong",
+   "name": "Cuồng Nộ",
+   "desc": "+20% công khi dưới nửa máu"
+  },
+  {
+   "id": "toc",
+   "name": "Thần Tốc",
+   "desc": "+12% tốc đánh"
+  },
+  {
+   "id": "phu",
+   "name": "Phú Quý",
+   "desc": "+25% sản lượng ở Linh Thú Viên"
+  },
+  {
+   "id": "menh",
+   "name": "Thiên Mệnh",
+   "desc": "+6% chí mạng"
+  },
+  {
+   "id": "hoi",
+   "name": "Tái Sinh",
+   "desc": "Tự hồi 1% máu mỗi giây"
+  },
+  {
+   "id": "xuyen",
+   "name": "Xuyên Giáp",
+   "desc": "Bỏ qua 20% phòng thủ"
+  }
+ ],
+ "gearExports": [
+  "CAT_NAME",
+  "GEAR_BASE",
+  "GEAR_PREFIX",
+  "ITEM",
+  "ITEMS",
+  "RARITY_COLOR",
+  "RARITY_NAME",
+  "SELL_PRICE",
+  "STAT_NAME",
+  "bonusText",
+  "rollGear"
+ ]
+}
