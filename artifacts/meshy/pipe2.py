@@ -27,6 +27,10 @@ M={
   prompt="Jade spirit deer, elegant Chinese mythological stag with jade green fur and white spots, large branching antlers covered in glowing pink cherry blossom flowers, white chest, slender legs with dark hooves, gentle eyes, standing on four legs in neutral pose, game creature, high detail, realistic",
   tex="jade green fur with white spots, cream white chest and belly, light brown antlers covered in glowing pink cherry blossom flowers, dark brown hooves, gentle black eyes",
   rig={"animation_type":"quadruped"}, acts=[1155,1174,1152,1196]),
+ 'linhho3':dict(
+  prompt="Three-tailed spirit fox standing on all four paws, horizontal quadruped body like a real fox, three separate long fluffy tails flowing backward behind its hips, sleek turquoise blue-green fur, white chest, small crystal horn on forehead, pointed ears, glowing cyan eyes, slender legs, standing on four legs in neutral side pose, game creature, high detail, realistic",
+  tex="turquoise teal fur with soft gradients, three fluffy turquoise tails with white tips, white fluffy chest, translucent cyan crystal horn, glowing cyan eyes, black nose, dark paws",
+  rig={"animation_type":"quadruped"}, acts=[1155,1174,1196]),
 }
 t=json.load(open('tasks.json'))
 def save(): json.dump(t,open('tasks.json','w'),indent=1)
