@@ -1,0 +1,6 @@
+build/
+game/
+artifacts/
+tools/
+blender/
+*.blend
