@@ -124,7 +124,7 @@ func _bar(col: Color, h := 14.0, w := 220.0) -> ProgressBar:
 
 # ---------------- title ----------------
 func title() -> void:
-	var m = _modal("Linh Thú Kỳ Đàm", false)
+	var m = _modal("Linh Thú Kỳ Đàm", false, 300.0)
 	var v: VBoxContainer = m.get_meta("body")
 	v.add_child(_lbl("Săn bắt · Thu phục · Nuôi dưỡng · Cưỡi linh thú", 18, C_GOLD))
 	v.add_child(_lbl("Tên tu sĩ:"))
@@ -345,7 +345,7 @@ func result(t: String, lines: Array, done: Callable) -> void:
 
 
 # ---------------- modal menus ----------------
-func _modal(title_t: String, closable := true) -> PanelContainer:
+func _modal(title_t: String, closable := true, max_h := 620.0) -> PanelContainer:
 	close()
 	g.paused = g.hero != null and true
 	modal = Control.new(); modal.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -354,7 +354,7 @@ func _modal(title_t: String, closable := true) -> PanelContainer:
 	var vs = root.get_viewport_rect().size
 	var p = PanelContainer.new()
 	p.add_theme_stylebox_override("panel", _sb(Color(0.12, 0.09, 0.07, 0.96), C_EDGE, 14, 3))
-	var w = minf(760.0, vs.x - 24.0); var h = minf(620.0, vs.y - 24.0)
+	var w = minf(760.0, vs.x - 24.0); var h = minf(max_h, vs.y - 24.0)
 	p.position = (vs - Vector2(w, h)) * 0.5; p.size = Vector2(w, h)
 	modal.add_child(p)
 	var outer = VBoxContainer.new(); p.add_child(outer)
@@ -373,6 +373,7 @@ func close() -> void:
 	if modal: modal.queue_free()
 	modal = null
 	modal_name = ""
+	root.get_viewport().gui_release_focus()
 	if g and g.hero: g.paused = false
 
 

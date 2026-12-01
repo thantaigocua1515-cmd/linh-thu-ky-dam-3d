@@ -323,6 +323,12 @@ func _camera(dt: float) -> void:
 	var d = cam_dist * (1.25 if riding else 1.0)
 	var off = Vector3(sin(cam_yaw) * cos(cam_pitch), -sin(cam_pitch), cos(cam_yaw) * cos(cam_pitch)) * d
 	var cp = cam_pos + off
+	if mode == "world":
+		for i in range(2, 10):
+			var sp: Vector3 = cam_pos + off * (i / 9.0)
+			if sp.y < ground_h(sp.x, sp.z) + 4.0 and world.resolve(sp, 0.35).distance_squared_to(sp) > 1e-4:
+				cp = cam_pos + off * maxf(0.3, (i - 1.5) / 9.0)
+				break
 	var gh = ground_h(cp.x, cp.z) + 0.8
 	if cp.y < gh: cp.y = gh
 	var sh = vfx.shake * (1.0 if GS.settings.shake else 0.0)

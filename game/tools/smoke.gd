@@ -55,6 +55,7 @@ func _ready() -> void:
 		for sk in DB.skills[spid]:
 			if not kinds.has(sk.kind): kinds[sk.kind] = sk
 	for k in kinds:
+		m.hero.position = m.resolve_p(Vector3(bp.x, m.ground_h(bp.x, bp.z), bp.z), 0.5)
 		var t = m.spawn_wild("docthiem", 10, m.hero.position + Vector3(randf_range(-1, 1), 0, -3.5))
 		await _w(0.1)
 		var caster: Unit = m.hero
@@ -147,7 +148,7 @@ func _ready() -> void:
 	await _w(5.0)
 	await _shot("10_duel")
 	for e in m.enemies: m.combat.damage(m.allies[0] if m.allies.size() else m.hero, e, 999999.0)
-	await _w(1.0)
+	await _w(2.0)
 	print("[smoke] duel rating ", GS.s.rating, " wins ", GS.s.wins)
 	m.ui.close(); m.modes.exit()
 	# biomes
