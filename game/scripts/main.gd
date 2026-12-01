@@ -199,7 +199,7 @@ func _unhandled_input(e: InputEvent) -> void:
 
 
 func _process(dt: float) -> void:
-	dt = minf(dt, 0.05)
+	dt = minf(dt, 0.1)
 	if hero == null or paused:
 		atmo.update(dt * 0.2, cam.global_position if cam else Vector3.ZERO)
 		if hero == null and cam:

@@ -219,6 +219,7 @@ func _build_terrain() -> void:
 	var mi := MeshInstance3D.new()
 	mi.mesh = m
 	mi.name = "Terrain"
+	if quality < 2: mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(mi)
 
 
@@ -260,7 +261,7 @@ func _build_liquids() -> void:
 
 
 func _build_grass() -> void:
-	var count: int = [9000, 22000, 42000, 60000][clampi(quality, 0, 3)]
+	var count: int = [8000, 15000, 42000, 60000][clampi(quality, 0, 3)]
 	var blade := _blade_mesh()
 	var mm := MultiMesh.new()
 	mm.transform_format = MultiMesh.TRANSFORM_3D

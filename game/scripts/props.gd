@@ -109,7 +109,7 @@ static func populate(w: World) -> void:
 		var key := "lily|%d|%d" % [floori(x / CHUNK), floori(z / CHUNK)]
 		if not buckets.has(key): buckets[key] = []
 		buckets[key].append(Transform3D(Basis(Vector3.UP, rng.randf() * TAU), Vector3(x, World.WATER_Y + 0.03, z)))
-	var vis := 150.0 if w.quality >= 2 else (110.0 if w.quality == 1 else 80.0)
+	var vis := 150.0 if w.quality >= 2 else (80.0 if w.quality == 1 else 60.0)
 	for key in buckets:
 		var parts: PackedStringArray = key.split("|")
 		var arr: Array = buckets[key]
@@ -126,7 +126,7 @@ static func populate(w: World) -> void:
 		mmi.visibility_range_end = vis * (0.55 if small else 1.0)
 		mmi.visibility_range_end_margin = 10.0
 		mmi.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_SELF if w.quality >= 2 else GeometryInstance3D.VISIBILITY_RANGE_FADE_DISABLED
-		if small or w.quality == 0:
+		if small or w.quality == 0 or (w.quality == 1 and parts[0] in ["bamboo", "rock_moss", "rock_lava", "rock_a"]):
 			mmi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 		w.props_root.add_child(mmi)
 

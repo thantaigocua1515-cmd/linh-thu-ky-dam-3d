@@ -33,16 +33,22 @@ Gear: rollGear(rarity,lvl) in old src/data/items.ts lines 82-106 (GEAR_BASE slot
 - Day/night cycle 420s; hours Tý..Hợi.
 - Online: /api/game POST {a,id,token,name,...}: presence, listings, list, cancel, buy, defense, opponents, result (old api/_core.ts uses Upstash Redis REST; copy).
 
-## Plan / status
-- [ ] Blender asset pipeline (blender/*.py -> game/assets/*.glb)
-- [ ] Godot project skeleton, renderer per-platform
-- [ ] World/terrain/biomes, water/lava/poison shaders, sky, day-night
-- [ ] Hero controller, camera, mount
-- [ ] Beasts (18) AI, combat, skills VFX, capture
-- [ ] UI (HUD, panels), mobile touch
-- [ ] Systems: inventory, shop, sanctuary, incubator, dungeons, arena, market, quests, save (local + Redis API)
-- [ ] Exports: Linux/Windows (GitHub release), Web (Vercel)
-- [ ] QA screenshots
+## Plan / status (2026-12-01)
+- [x] Blender asset pipeline (blender/*.py -> game/assets/*.glb): 18 beasts, 2 heroes, props
+- [x] Godot project, renderer per-platform (desktop Forward+, web/mobile gl_compatibility, web default quality 0)
+- [x] World/terrain/biomes, water/lava/poison shaders, sky, day-night, weather
+- [x] Hero controller, orbit camera (+prop pull-in), mount + terrain rules
+- [x] Beasts AI, combat (12 skill kinds, 5-beat VFX, pooled), statuses, capture
+- [x] UI (HUD, minimap, all menus), touch joystick/camera/buttons, no-select CSS on web
+- [x] Systems: inventory/gear, shop, sanctuary, incubator, dungeons, arena, market, save local + Redis API (save/load)
+- [x] Exports: Linux, Windows (build/, not committed), Web (web/, deployed to https://linh-thu-ky-dam-3d.vercel.app)
+- [x] Smoke test game/tools/smoke.tscn -> SMOKE OK (menus, dungeon clear, duel, 3 biomes, reload)
+
+## Known limits / next
+- VM is software GL (llvmpipe): ~0.3-3 fps, so interactive play here feels frozen; real-GPU FPS unmeasured.
+- Prims per frame (spawn, bamboo): q2 ~1.2M, q1 ~0.4M after terrain shadow off + bamboo decimation (14k -> 5k tris), q0 lower.
+- Not run interactively: Windows exe, real mobile device, full market buy/sell + online arena round trip.
+- Visual polish still procedural (town props, arena geometry).
 
 ## Verified env facts
 - Forward+ runs on VM: `DISPLAY=:0 godot --rendering-method forward_plus` -> Vulkan llvmpipe (slow, software). Compatibility also available.
@@ -57,8 +63,7 @@ Gear: rollGear(rarity,lvl) in old src/data/items.ts lines 82-106 (GEAR_BASE slot
 - game/shaders/creature.gdshader + scripts/creature_mat.gd (CreatureMat.make/apply): material ids 0 fur..8 feather, hurt/dissolve/hue_shift.
 - tools/prev.sh <id> <out> <dist> anim:t:yaw... ; tools/lineup.sh <out> <anim> <t> <yaw> ids... (renders via Godot Forward+ on llvmpipe).
 
-## Godot code (in progress, session 3)
-- autoloads (to register in project.godot): DB=scripts/db.gd (data+beast math port), GS=scripts/gs.gd (save user://ltkd3d_save.json, settings.cfg, call_api -> /api/game, cloud save/load actions 'save'/'load' TO ADD in api).
-- scripts/world.gd (class World): heightfield 480m, biome weights (bamboo N, swamp E, volcano SW, town r<44), roads to portals, water plane y=-0.35 (swamp), lava plane, volcano cone at (-140,150), grass multimesh wrapping around player (shaders/grass.gdshader), blockers grid, terrain_kind(). SPOTS dict for town stations/portals. Calls Props.populate(self) (scripts/props.gd TODO).
-- scripts/tex.gd (Tex.noise_set), shaders terrain/water/lava/grass written.
-- TODO next: scripts/props.gd + blender/props.py (bamboo, trees, rocks, buildings, lantern, portal, altar), unit.gd, combat.gd, vfx.gd + shaders/fx.gdshader, hud.gd (Theme w/ assets/fonts/BeVietnamPro), main.gd + scenes/main.tscn, api/game.ts for Vercel, export presets.
+## Godot code
+- autoloads DB (scripts/db.gd), GS (scripts/gs.gd). main.gd coordinator, combat.gd, vfx.gd, unit.gd, modes.gd (dungeon/duel), ui.gd (code UI), world.gd, props.gd, atmo.gd.
+- api/_core.ts (Redis prefix ltkd3d:, actions incl. save/load/market/duel). .vercelignore excludes build/game/blender/artifacts/tools.
+- Debug tip: perf breakdown by hiding Grass / props_root / sun shadow and reading RenderingServer TOTAL_PRIMITIVES_IN_FRAME.

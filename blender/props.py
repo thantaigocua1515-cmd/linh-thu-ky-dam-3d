@@ -23,7 +23,7 @@ def P(kind, loc, size, rot=(0, 0, 0), col='#888', mat=0, emit=0.0, seg=10, jit=0
     elif kind == 'ico':
         bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=kw.get('sub', 2), radius=1)
     elif kind == 'torus':
-        bpy.ops.mesh.primitive_torus_add(major_segments=seg, minor_segments=8, major_radius=1, minor_radius=kw.get('minor', 0.2))
+        bpy.ops.mesh.primitive_torus_add(major_segments=seg, minor_segments=kw.get('mseg', 8), major_radius=1, minor_radius=kw.get('minor', 0.2))
     ob = bpy.context.view_layer.objects.active
     ob.scale = size
     ob.rotation_euler = rot
@@ -89,7 +89,7 @@ def export(name, out):
 # ------------------------------------------------------------ nature
 def bamboo():
     rnd = random.Random(3)
-    for k in range(7):
+    for k in range(5):
         a, r = rnd.uniform(0, TAU), rnd.uniform(0.1, 0.9)
         x, y = C(a) * r, S(a) * r
         h = rnd.uniform(6, 10)
@@ -99,15 +99,15 @@ def bamboo():
             z = i * h / segs
             px, py = x + lean[0] * z, y + lean[1] * z
             g = '#6f9a3a' if i % 3 else '#86ad48'
-            P('cyl', (px, py, z + h / segs / 2), (0.075, 0.075, h / segs / 2 - 0.02), col=g, grad='#9ec060', mat=7, seg=8)
-            P('torus', (px, py, z), (0.08, 0.08, 0.08), col='#4f7428', mat=7, seg=8, minor=0.25)
-        for j in range(5):  # leaf sprays
+            P('cyl', (px, py, z + h / segs / 2), (0.075, 0.075, h / segs / 2 - 0.02), col=g, grad='#9ec060', mat=7, seg=6)
+            P('torus', (px, py, z), (0.08, 0.08, 0.08), col='#4f7428', mat=7, seg=6, mseg=4, minor=0.25)
+        for j in range(4):  # leaf sprays
             z = h * rnd.uniform(0.55, 1.0)
             px, py = x + lean[0] * z, y + lean[1] * z
             for q in range(4):
                 b = rnd.uniform(0, TAU)
                 P('sphere', (px + C(b) * 0.45, py + S(b) * 0.45, z - 0.15), (0.5, 0.07, 0.025), rot=(0.3, -0.5, b),
-                  col='#4f8a2a', grad='#8ec850', mat=7, seg=6, ao=False)
+                  col='#4f8a2a', grad='#8ec850', mat=7, seg=4, ao=False)
 
 
 def tree(kind='broad', seed=1):

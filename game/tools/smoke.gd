@@ -148,7 +148,7 @@ func _ready() -> void:
 	await _w(5.0)
 	await _shot("10_duel")
 	for e in m.enemies: m.combat.damage(m.allies[0] if m.allies.size() else m.hero, e, 999999.0)
-	await _w(2.0)
+	await _w(3.0)
 	print("[smoke] duel rating ", GS.s.rating, " wins ", GS.s.wins)
 	m.ui.close(); m.modes.exit()
 	# biomes
