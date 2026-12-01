@@ -4,3 +4,4 @@ artifacts/smoke/
 node_modules/
 .vercel
 .env*
+game/.godot/
