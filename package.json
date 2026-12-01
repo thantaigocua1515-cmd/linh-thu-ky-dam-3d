@@ -1,0 +1,7 @@
+{
+  "name": "linh-thu-ky-dam-3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Linh Thú Kỳ Đàm 3D — Godot + Blender. Web build in web/, API in api/."
+}

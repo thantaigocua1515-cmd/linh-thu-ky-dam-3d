@@ -37,6 +37,15 @@ static func place(w: World, name: String, p: Vector3, yaw := 0.0, s := 1.0, bloc
 	return mi
 
 
+static func place_local(parent: Node3D, name: String, p: Vector3, yaw := 0.0, s := 1.0) -> MeshInstance3D:
+	var mi := MeshInstance3D.new()
+	mi.mesh = mesh(name)
+	mi.material_override = material()
+	parent.add_child(mi)
+	mi.transform = Transform3D(Basis(Vector3.UP, yaw).scaled(Vector3.ONE * s), p)
+	return mi
+
+
 static func populate(w: World) -> void:
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 4242

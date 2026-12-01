@@ -1,0 +1,4 @@
+build/
+.vercel/
+artifacts/smoke/
+node_modules/

@@ -165,7 +165,8 @@ func call_api(a: String, extra := {}) -> Dictionary:
 	if r[0] != HTTPRequest.RESULT_SUCCESS or r[1] >= 500:
 		online = false
 		return {"ok": false, "err": "offline"}
-	var j = JSON.parse_string((r[3] as PackedByteArray).get_string_from_utf8())
+	var jp := JSON.new()
+	var j = jp.data if jp.parse((r[3] as PackedByteArray).get_string_from_utf8()) == OK else null
 	if not (j is Dictionary):
 		online = false
 		return {"ok": false, "err": "offline"}
@@ -179,6 +180,8 @@ func cloud_save() -> void:
 	var r := await call_api("save", {"save": s})
 	if r.get("ok", false):
 		store = str(r.get("store", store))
+		var team := fighters()
+		if team.size(): call_api("defense", {"team": team, "lvl": int(s.get("lvl", 1))})
 
 
 ## pull a newer cloud save for this id (used on boot)
@@ -199,3 +202,211 @@ const ERR_TEXT := {
 	"self": "Không thể mua của chính mình", "private": "Giao dịch này dành cho người khác", "auth": "Lỗi định danh",
 	"full": "Chợ đã đầy", "owner": "Không phải của bạn", "team": "Đội hình trống", "opp": "Đối thủ không còn",
 }
+
+
+# ---------------- beasts / sanctuary / eggs / items ----------------
+func add_beast(b: Dictionary) -> void:
+	b.erase("hp")
+	s.beasts.append(b)
+	if s.fighters.size() < 2:
+		s.fighters.append(b.uid)
+	dirty()
+
+
+func release(uid: String) -> void:
+	var b := beast(uid)
+	if b.is_empty() or s.beasts.size() <= 1: return
+	var r: String = str(DB.sp(b.sp).get("produce", "linhThao"))
+	s.res[r] = int(s.res.get(r, 0)) + 3 + int(b.lvl)
+	s.beasts.erase(b)
+	s.fighters.erase(uid)
+	s.sanct.erase(uid)
+	if s.get("mount", "") == uid: s.mount = ""
+	dirty()
+
+
+func sanct_rate(b: Dictionary) -> float:
+	var sp: Dictionary = DB.sp(b.sp)
+	return (0.8 + int(b.lvl) * 0.06) * (1.0 + 0.25 * (int(sp.rarity) - 1)) * (1.25 if b.passive == "phu" else 1.0) * (1.5 if b.shiny else 1.0)
+
+
+## credit sanctuary production since last tick (per minute, capped 8h)
+func sanct_tick() -> Dictionary:
+	var got := {}
+	if s.is_empty(): return got
+	var mins: float = minf(480.0, (now() - float(s.get("sanctTick", now()))) / 60.0)
+	s.sanctTick = now()
+	if not s.has("sanctAcc"): s.sanctAcc = {}
+	for uid in s.sanct:
+		var b := beast(uid)
+		if b.is_empty(): continue
+		var r: String = str(DB.sp(b.sp).get("produce", "linhThao"))
+		var acc: float = float(s.sanctAcc.get(uid, 0.0)) + sanct_rate(b) * mins
+		var whole := int(acc)
+		s.sanctAcc[uid] = acc - whole
+		if whole > 0:
+			s.res[r] = int(s.res.get(r, 0)) + whole
+			got[r] = int(got.get(r, 0)) + whole
+	return got
+
+
+func upgrade_sanct() -> String:
+	var n: int = int(s.sanctSlots) - 2
+	if n > 8: return "Linh Viên đã tối đa"
+	var cost := {"gold": 250 * n, "khoangThach": 8 * n, "linhThao": 6 * n}
+	if not pay(cost): return "Không đủ nguyên liệu"
+	s.sanctSlots = int(s.sanctSlots) + 1
+	dirty()
+	return ""
+
+
+func upgrade_incub() -> String:
+	var n: int = int(s.incubSlots)
+	if n >= 4: return "Lò ấp đã tối đa"
+	if not pay({"gold": 400 * n, "hoaTinh": 10 * n, "quangTinh": 4 * n}): return "Không đủ nguyên liệu"
+	s.incubSlots = n + 1
+	dirty()
+	return ""
+
+
+func pay(cost: Dictionary) -> bool:
+	for k in cost:
+		var have: int = int(s.gold) if k == "gold" else int(s.res.get(k, 0))
+		if have < int(cost[k]): return false
+	for k in cost:
+		if k == "gold": s.gold = int(s.gold) - int(cost[k])
+		else: s.res[k] = int(s.res[k]) - int(cost[k])
+	return true
+
+
+const EGG_DUR := [0, 90, 200, 420]
+
+func incubate(egg_id: String) -> String:
+	if s.incub.size() >= int(s.incubSlots): return "Lò ấp đã đầy"
+	for e in s.eggs:
+		if e.id == egg_id:
+			s.eggs.erase(e)
+			s.incub.append({"egg": e, "start": now(), "dur": EGG_DUR[clampi(int(e.tier), 1, 3)]})
+			dirty()
+			return ""
+	return "Không tìm thấy trứng"
+
+
+func incub_left(slot: Dictionary) -> float:
+	return maxf(0.0, float(slot.start) + float(slot.dur) - now())
+
+
+func speed_hatch(i: int) -> String:
+	var sl: Dictionary = s.incub[i]
+	var c := int(ceil(incub_left(sl) / 30.0))
+	if int(s.res.get("quangTinh", 0)) < c: return "Cần %d Quang Tinh" % c
+	s.res.quangTinh = int(s.res.quangTinh) - c
+	sl.start = now() - float(sl.dur)
+	dirty()
+	return ""
+
+
+func hatch(i: int) -> Dictionary:
+	var sl: Dictionary = s.incub[i]
+	if incub_left(sl) > 0.0: return {}
+	var e: Dictionary = sl.egg
+	var tier := int(e.tier)
+	var pool := []
+	var tot := 0.0
+	for id in DB.species:
+		var sp: Dictionary = DB.species[id]
+		if sp.get("boss", false) or float(sp.get("catchRate", 0)) <= 0.0: continue
+		if e.el != "any" and sp.element != e.el: continue
+		var w := 1.0 / pow(float(sp.rarity), 0.6 if tier == 3 else 1.3)
+		pool.append([id, w]); tot += w
+	if pool.is_empty(): return {}
+	var r := randf() * tot
+	var pick: String = pool[0][0]
+	for p in pool:
+		r -= p[1]
+		if r <= 0.0: pick = p[0]; break
+	var b := DB.make_beast(pick, 1 + tier * 2, float(tier - 1))
+	s.incub.remove_at(i)
+	add_beast(b)
+	dex_mark(pick, true)
+	return b
+
+
+func sell_res(k: String, n: int) -> int:
+	n = mini(n, int(s.res.get(k, 0)))
+	var price := 6 if k == "quangTinh" else (4 if k in ["hoaTinh", "docDich"] else 3)
+	s.res[k] = int(s.res[k]) - n
+	s.gold = int(s.gold) + n * price
+	dirty()
+	return n * price
+
+
+func buy(id: String, n := 1) -> String:
+	var it: Dictionary = DB.items[id]
+	var c := int(it.price) * n
+	if int(s.gold) < c: return "Không đủ linh thạch"
+	s.gold = int(s.gold) - c
+	add_item(id, n)
+	return ""
+
+
+func sell_item(id: String, n := 1) -> int:
+	n = mini(n, count(id))
+	var g := DB.sell_price(id) * n
+	add_item(id, -n)
+	s.gold = int(s.gold) + g
+	return g
+
+
+func sell_gear(gid: String) -> int:
+	for gr in s.gear:
+		if gr.uid == gid:
+			var v := 30 * int(gr.rarity) * int(gr.rarity) + int(gr.lvl) * 4
+			s.gear.erase(gr)
+			s.gold = int(s.gold) + v
+			dirty()
+			return v
+	return 0
+
+
+func equip(gid: String, uid: String) -> void:
+	var b := beast(uid)
+	var gr: Dictionary = {}
+	for x in s.gear:
+		if x.uid == gid: gr = x
+	if b.is_empty() or gr.is_empty(): return
+	s.gear.erase(gr)
+	if b.get("gear") is Dictionary and not b.gear.is_empty(): s.gear.append(b.gear)
+	b.gear = gr
+	dirty()
+
+
+func unequip(uid: String) -> void:
+	var b := beast(uid)
+	if b.is_empty() or not (b.get("gear") is Dictionary) or b.gear.is_empty(): return
+	s.gear.append(b.gear)
+	b.erase("gear")
+	dirty()
+
+
+func open_chest(tier: int) -> Array:
+	var got := []
+	var pool := []
+	for it in DB.item_list:
+		if it.cat in ["ruong", "vat"]: continue
+		var r := int(it.rarity)
+		if r >= mini(tier, 3) - 1 and r <= tier + 1: pool.append(it.id)
+	for i in 2 + tier:
+		var id: String = pool[randi() % pool.size()]
+		var n := 5 if id == "phu" else 1
+		add_item(id, n)
+		got.append("%s ×%d" % [DB.items[id].name, n])
+	var gold := 40 * tier * tier + randi() % 60
+	s.gold = int(s.gold) + gold
+	got.append("%d linh thạch" % gold)
+	if randf() < [0.0, 0.25, 0.6, 0.9, 1.0][clampi(tier, 0, 4)]:
+		var gr := DB.roll_gear(mini(5, tier + (1 if randf() < 0.3 else 0)), int(s.lvl) + 2)
+		s.gear.append(gr)
+		got.append(gr.name)
+	dirty()
+	return got

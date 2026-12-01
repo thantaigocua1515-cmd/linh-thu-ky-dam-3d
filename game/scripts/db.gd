@@ -156,7 +156,7 @@ func beast_skills(b: Dictionary) -> Array:
 
 
 func skill_scale(lvl: int, sk: Dictionary) -> float:
-	return 1.0 + maxf(0, lvl - int(sk.get("unlock", 1))) * 0.025
+	return 1.0 + maxf(0, lvl - int(sk.get("unlock", 1))) * 0.03
 
 
 func roll_gear(rarity: int, lvl: int, slot := "") -> Dictionary:
