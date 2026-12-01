@@ -48,3 +48,17 @@ Gear: rollGear(rarity,lvl) in old src/data/items.ts lines 82-106 (GEAR_BASE slot
 - Forward+ runs on VM: `DISPLAY=:0 godot --rendering-method forward_plus` -> Vulkan llvmpipe (slow, software). Compatibility also available.
 - Old repo api/_core.ts copied to artifacts/old_api_core.ts.txt (Upstash REST + in-memory fallback, actions presence/listings/list/cancel/buy/defense/opponents/result).
 - Next step: write blender/build_assets.py (hero nam/nu rigged + anims idle/walk/run/attack/cast/ride/hurt; 18 beasts rigged + idle/walk/run/attack/hurt; props), export GLB to game/assets/models.
+
+## Asset pipeline (built)
+- blender/rig.py: Rig (metaball node graph -> mesh, vertex color 'Col', UV=(emit, mat/10+.05), auto armature from graph, custom distance weights, parts rigid to bone, NLA-track actions export GLB). Metaball surface radius = 0.62*radius (stiffness 2.6) — calibrated.
+- blender/anims.py: quad_set (idle/walk/run/attack/cast/hurt/die). TODO bird_set, snake_set, hover_set, hero_set.
+- blender/beasts.py: ALL 18 species built+exported (+ <id>.json sidecar: seat, height, head; models face -Z in Godot).
+- blender/heroes.py: hero_nam/hero_nu (anims idle walk run attack cast capture hurt die ride ride_run). Leaf panels hang via rot X≈-1.5 (leaf mesh grows +Y).
+- game/shaders/creature.gdshader + scripts/creature_mat.gd (CreatureMat.make/apply): material ids 0 fur..8 feather, hurt/dissolve/hue_shift.
+- tools/prev.sh <id> <out> <dist> anim:t:yaw... ; tools/lineup.sh <out> <anim> <t> <yaw> ids... (renders via Godot Forward+ on llvmpipe).
+
+## Godot code (in progress, session 3)
+- autoloads (to register in project.godot): DB=scripts/db.gd (data+beast math port), GS=scripts/gs.gd (save user://ltkd3d_save.json, settings.cfg, call_api -> /api/game, cloud save/load actions 'save'/'load' TO ADD in api).
+- scripts/world.gd (class World): heightfield 480m, biome weights (bamboo N, swamp E, volcano SW, town r<44), roads to portals, water plane y=-0.35 (swamp), lava plane, volcano cone at (-140,150), grass multimesh wrapping around player (shaders/grass.gdshader), blockers grid, terrain_kind(). SPOTS dict for town stations/portals. Calls Props.populate(self) (scripts/props.gd TODO).
+- scripts/tex.gd (Tex.noise_set), shaders terrain/water/lava/grass written.
+- TODO next: scripts/props.gd + blender/props.py (bamboo, trees, rocks, buildings, lantern, portal, altar), unit.gd, combat.gd, vfx.gd + shaders/fx.gdshader, hud.gd (Theme w/ assets/fonts/BeVietnamPro), main.gd + scenes/main.tscn, api/game.ts for Vercel, export presets.
