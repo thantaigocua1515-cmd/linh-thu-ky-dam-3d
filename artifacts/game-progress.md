@@ -43,6 +43,7 @@ Gear: rollGear(rarity,lvl) in old src/data/items.ts lines 82-106 (GEAR_BASE slot
 - [x] Systems: inventory/gear, shop, sanctuary, incubator, dungeons, arena, market, save local + Redis API (save/load)
 - [x] Exports: Linux, Windows (build/, not committed), Web (web/, deployed to https://linh-thu-ky-dam-3d.vercel.app)
 - [x] Smoke test game/tools/smoke.tscn -> SMOKE OK (menus, dungeon clear, duel, 3 biomes, reload)
+- [x] Queued combat callbacks no longer touch freed units (main.discard hides then frees after 2.5 s). Latest smoke: SMOKE OK, 0 engine errors, duel win +25 rating.
 
 ## Known limits / next
 - VM is software GL (llvmpipe): ~0.3-3 fps, so interactive play here feels frozen; real-GPU FPS unmeasured.

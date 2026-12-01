@@ -78,7 +78,7 @@ func _cloud_boot() -> void:
 	if OS.get_environment("LTKD_OFFLINE") != "": return
 	if await GS.cloud_load():
 		ui.toast("Đã tải bản lưu mới hơn từ máy chủ", "good")
-		hero.queue_free(); hero = null
+		discard(hero); hero = null
 		start()
 	elif GS.online:
 		ui.toast("Đã kết nối máy chủ (%s)" % GS.store)
@@ -99,9 +99,18 @@ func _inputs() -> void:
 		var e = InputEventJoypadButton.new(); e.button_index = pads[a]; InputMap.action_add_event(a, e)
 
 
+# Units can still be captured by queued combat lambdas; free them only after those expire.
+func discard(u) -> void:
+	if u == null or not is_instance_valid(u): return
+	u.dead = true
+	u.visible = false
+	u.process_mode = Node.PROCESS_MODE_DISABLED
+	get_tree().create_timer(2.5).timeout.connect(u.queue_free)
+
+
 # ---------------- team ----------------
 func spawn_team() -> void:
-	for a in allies: a.queue_free()
+	for a in allies: discard(a)
 	allies = []
 	for uid in GS.s.fighters:
 		var b = GS.beast(uid)
@@ -156,7 +165,7 @@ func toggle_ride() -> void:
 func dismount(silent := false) -> void:
 	if mount_u:
 		vfx.burst(mount_u.position + Vector3(0, 1, 0), Vfx.pal(mount_u.element)[1], 20, 3.0, 0.3, 0.6, 1.0, 1.0, true, 1)
-		mount_u.queue_free()
+		discard(mount_u)
 	mount_u = null
 	riding = false
 	if hero:
@@ -603,11 +612,11 @@ func _update_wilds(dt: float) -> void:
 			w.set_dissolve(clampf((w.death_t - 0.9) / 1.0, 0.0, 1.0))
 			if w.death_t > 2.0: w.visible = false
 			if w.death_t > 4.0:
-				w.queue_free(); wilds.remove_at(i)
+				discard(w); wilds.remove_at(i)
 			continue
 		var dh = w.position.distance_to(hero.position)
 		if dh > 62.0 and not w.aggro:
-			w.queue_free(); wilds.remove_at(i); continue
+			discard(w); wilds.remove_at(i); continue
 		var in_town = Vector2(hero.position.x, hero.position.z).length() < World.TOWN_R
 		if not w.aggro and w.sp.get("aggressive", false) and dh < 6.5 and not in_town and hero.invuln <= 0.0 and not riding:
 			w.aggro = true
@@ -816,7 +825,7 @@ func _capture_done(u: Unit, ok: bool, tal: String, card: Node3D) -> void:
 		if b.shiny or int(u.sp.rarity) >= 4: ui.banner("Thu phục thành công!", DB.bname(b) + (" ✦" if b.shiny else ""))
 		else: ui.toast("Thu phục %s Lv%d!" % [DB.bname(b), b.lvl], "gold")
 		wilds.erase(u)
-		u.queue_free()
+		discard(u)
 		if GS.s.fighters.size() < 2 and GS.s.fighters.has(b.uid): spawn_team()
 	else:
 		u.set_dissolve(0.0)

@@ -73,7 +73,7 @@ func _ready() -> void:
 		m.beast_skill(i); await _w(1.0)
 	# capture
 	for x in m.wilds.duplicate():
-		if is_instance_valid(x): x.queue_free()
+		if is_instance_valid(x): m.discard(x)
 	m.wilds = []
 	var before: int = GS.s.beasts.size()
 	var cap = m.spawn_wild("thuymang", 4, m.hero.position + Vector3(0, 0, -4))

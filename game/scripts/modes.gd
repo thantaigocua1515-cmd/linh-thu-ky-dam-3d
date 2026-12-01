@@ -61,7 +61,7 @@ func _build(style: String) -> void:
 func _enter(style: String) -> void:
 	_ret = g.hero.position
 	if g.riding: g.dismount(true)
-	for w in g.wilds: w.queue_free()
+	for w in g.wilds: g.discard(w)
 	g.wilds = []
 	_build(style)
 	g.hero.position = center + Vector3(0, 0, R * 0.55)
@@ -183,7 +183,7 @@ func _update_enemies(dt: float) -> void:
 			e.death_t += dt
 			e.set_dissolve(clampf((e.death_t - 0.9) / 1.0, 0.0, 1.0))
 			if e.death_t > 2.0: e.visible = false
-			if e.death_t > 4.0: e.queue_free(); g.enemies.remove_at(i)
+			if e.death_t > 4.0: g.discard(e); g.enemies.remove_at(i)
 			continue
 		if e.stun > 0.0 or (g.mode == "duel" and countdown > 0.0):
 			e.vel = Vector3.ZERO; e.tick(dt, floor_y); continue
@@ -256,7 +256,7 @@ func fail(msg: String) -> void:
 
 func exit() -> void:
 	active = false
-	for e in g.enemies: e.queue_free()
+	for e in g.enemies: g.discard(e)
 	g.enemies = []
 	g.mode = "world"
 	g.hero.invuln = 2.0
